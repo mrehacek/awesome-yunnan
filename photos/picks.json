@@ -1,0 +1,1673 @@
+{
+ "version": 1,
+ "places": {
+  "Kunming": [
+   {
+    "id": "u-my213hsk5uta",
+    "file": "kunming/u-my213hsk5uta.jpg",
+    "thumb": "kunming/u-my213hsk5uta_t.jpg",
+    "caption": "Kunming skyline",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%8D%8E%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_04.jpg",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "id": "kunming-08",
+    "file": "kunming/08.jpg",
+    "thumb": "kunming/08_t.jpg",
+    "caption": "Inside a food hall in Kunming",
+    "author": "wanghongliu",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E_%E7%A5%A5%E4%BA%91%E7%BE%8E%E9%A3%9F%E5%9F%8E_indoor_-_panoramio.jpg",
+    "w": 1280,
+    "h": 954
+   },
+   {
+    "id": "kunming-15",
+    "file": "kunming/15.jpg",
+    "thumb": "kunming/15_t.jpg",
+    "caption": "Pedestrian street in Kunming",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunming_Walking_Street_(9964721874).jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "kunming-04",
+    "file": "kunming/04.jpg",
+    "thumb": "kunming/04_t.jpg",
+    "caption": "Running Bull monument by Kunming railway station",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kunming_Yunnan_Square-in-front-of_the-railway-station-01.jpg",
+    "w": 1280,
+    "h": 1024
+   },
+   {
+    "id": "u-my216qjsm4v2",
+    "file": "kunming/u-my216qjsm4v2.jpg",
+    "thumb": "kunming/u-my216qjsm4v2_t.jpg",
+    "caption": "Boats among autumn trees",
+    "author": "Unknown",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "",
+    "w": 707,
+    "h": 980
+   }
+  ],
+  "Stone Forest": [
+   {
+    "id": "stone-forest-29",
+    "file": "stone-forest/29.jpg",
+    "thumb": "stone-forest/29_t.jpg",
+    "caption": "Stone Forest",
+    "author": "JtWang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E7%9F%B3%E6%9E%97_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "stone-forest-01",
+    "file": "stone-forest/01.jpg",
+    "thumb": "stone-forest/01_t.jpg",
+    "caption": "Zigzag bridge over the Lotus Pond",
+    "author": "江上清风1961",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%9F%B3%E6%9E%97%E9%A3%8E%E6%99%AF-%E8%8E%B2%E8%8A%B1%E6%B1%A0%E4%B8%8A%E4%B9%9D%E6%9B%B2%E6%A1%A5_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "stone-forest-09",
+    "file": "stone-forest/09.jpg",
+    "thumb": "stone-forest/09_t.jpg",
+    "caption": "Limestone pillars",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shilin_Stone_Forest_(53696265903).jpg",
+    "w": 1280,
+    "h": 854
+   }
+  ],
+  "Dounan Flower Market": [
+   {
+    "id": "dounan-flower-market-18",
+    "file": "dounan-flower-market/18.jpg",
+    "thumb": "dounan-flower-market/18_t.jpg",
+    "caption": "Traders bundling roses",
+    "author": "drnan tu from Shenzhen, China",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E6%96%97%E5%8D%97%E8%8A%B1%E5%8D%89%E5%B8%82%E5%9C%BA_(8511603207).jpg",
+    "w": 1280,
+    "h": 956
+   }
+  ],
+  "Green Lake Park": [
+   {
+    "id": "u-my2c0k0ntxqr",
+    "file": "green-lake-park/u-my2c0k0ntxqr.jpg",
+    "thumb": "green-lake-park/u-my2c0k0ntxqr_t.jpg",
+    "caption": "Green Lake Park from the air",
+    "author": "dynamic-media.tacdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://dynamic-media.tacdn.com/media/photo-o/34/27/c9/6b/caption.jpg?w=700&h=500&s=1",
+    "w": 700,
+    "h": 500
+   },
+   {
+    "id": "u-my2c0ntoipcu",
+    "file": "green-lake-park/u-my2c0ntoipcu.jpg",
+    "thumb": "green-lake-park/u-my2c0ntoipcu_t.jpg",
+    "caption": "Island pavilion and its reflection",
+    "author": "d2vbr83hnyiux1.cloudfront.net",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://d2vbr83hnyiux1.cloudfront.net/image/975050285728/image_ml7jbgfub573de4ldpf30g3l1h",
+    "w": 1067,
+    "h": 1600
+   }
+  ],
+  "Yuantong Temple": [
+   {
+    "id": "yuantong-temple-15",
+    "file": "yuantong-temple/15.jpg",
+    "thumb": "yuantong-temple/15_t.jpg",
+    "caption": "Octagonal pavilion",
+    "author": "xiquinhosilva",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:55606-Kunming-Yuantong-Temple.jpg",
+    "w": 1280,
+    "h": 848
+   },
+   {
+    "id": "yuantong-temple-24",
+    "file": "yuantong-temple/24.jpg",
+    "thumb": "yuantong-temple/24_t.jpg",
+    "caption": "Monks on the pond terrace",
+    "author": "Daderot",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuantong_Temple,_Kunming_-_DSC03353.JPG",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "yuantong-temple-20",
+    "file": "yuantong-temple/20.jpg",
+    "thumb": "yuantong-temple/20_t.jpg",
+    "caption": "Covered walkway below the cliff",
+    "author": "tak.wing",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E5%9C%86%E9%80%9A%E5%AF%BA_-_5059911246.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Pu’er": [
+   {
+    "id": "u-my20zk4kz2lb",
+    "file": "puer/u-my20zk4kz2lb.jpg",
+    "thumb": "puer/u-my20zk4kz2lb_t.jpg",
+    "caption": "Village above a sea of clouds",
+    "author": "images.openai.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://images.openai.com/static-rsc-4/F031X7KcgKRa7XuHDYTNmcfcreXZ8jJSAppmuNGd3ti_Y9CeTxGIrJNwpBl03dCb6_KdhKn8k9dQ06mF1T1mUILAJgXIfwSaihXWf3RsmBOiU5ulRHWPyRmdQ9HZ-9NdSF6lZQ_uHYsIsx2xTW6LlkKFdj64qjBJh8byFcko9QqaoVMHV441imsWNSu2KMFo?purpose=fullsize",
+    "w": 1600,
+    "h": 1067
+   },
+   {
+    "id": "puer-16",
+    "file": "puer/16.jpg",
+    "thumb": "puer/16_t.jpg",
+    "caption": "Pu’er city from the plane",
+    "author": "維基小霸王",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AE%E6%B4%B1%E5%B8%82_3.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "u-my210p8sug23",
+    "file": "puer/u-my210p8sug23.jpg",
+    "thumb": "puer/u-my210p8sug23_t.jpg",
+    "caption": "Picking tea from old trees",
+    "author": "images.openai.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://images.openai.com/static-rsc-4/BqeWQMZNPUes6oIaJADcbkUbcqTNv9GBiFTWGRqD7kufL_5iMZG8Xxp_WC2_aRq7Hd0FO8V0zn6jgGjF8jOFVujzri28UrJXxZ1vo-fkjv7ule_0Q2095NCiYyYCr7BSLJ1RSK9d4z9eb3seDKvWg2fhD294-vkOyl2am1pGc80Bpqk-nmTGfqWuDr6tt3va?purpose=fullsize",
+    "w": 1080,
+    "h": 720
+   },
+   {
+    "id": "puer-24",
+    "file": "puer/24.jpg",
+    "thumb": "puer/24_t.jpg",
+    "caption": "Steaming the tea",
+    "author": "Matthieu Lelievre",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Making_Pu%27er_tea,_Yunnan_01.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "puer-28",
+    "file": "puer/28.jpg",
+    "thumb": "puer/28_t.jpg",
+    "caption": "Tea fields near Yixiang",
+    "author": "User:CatOnMars",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_Plantations_around_Yixiang,_Pu%27er_02.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "id": "puer-21",
+    "file": "puer/21.jpg",
+    "thumb": "puer/21_t.jpg",
+    "caption": "Making pu’er tea",
+    "author": "Matthieu Lelievre",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Making_Pu%27er_tea,_Yunnan_02.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Nakeli village": [
+   {
+    "id": "u-my2bxz6j93mk",
+    "file": "nakeli-village/u-my2bxz6j93mk.jpg",
+    "thumb": "nakeli-village/u-my2bxz6j93mk_t.jpg",
+    "caption": "Village by a stream in the morning mist (the picture looks computer-made)",
+    "author": "ak-d.tripcdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://ak-d.tripcdn.com/images/1mi5z12000uddcurxDF19.jpg?proc=resize%2Fm_z%2Cw_375%2Ch_0%3Bformat%2Ff_webp%2C9C2E",
+    "w": 375,
+    "h": 500
+   },
+   {
+    "id": "u-my2byqontupc",
+    "file": "nakeli-village/u-my2byqontupc.jpg",
+    "thumb": "nakeli-village/u-my2byqontupc_t.jpg",
+    "caption": "Tea Horse Road gate",
+    "author": "q8.itc.cn",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://q8.itc.cn/q_70/images03/20241031/5571039269b24b40a74be9f73e6030e2.jpeg",
+    "w": 768,
+    "h": 1024
+   },
+   {
+    "id": "u-my2by9woa30g",
+    "file": "nakeli-village/u-my2by9woa30g.jpg",
+    "thumb": "nakeli-village/u-my2by9woa30g_t.jpg",
+    "caption": "Stone street with tea shops",
+    "author": "ayundi.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.ayundi.com/uploadfile/202502/990688313fa9fb6.png",
+    "w": 1107,
+    "h": 829
+   },
+   {
+    "id": "u-my2bym3sj901",
+    "file": "nakeli-village/u-my2bym3sj901.jpg",
+    "thumb": "nakeli-village/u-my2bym3sj901_t.jpg",
+    "caption": "Courtyard gate (the picture looks computer-made)",
+    "author": "ak-d.tripcdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://ak-d.tripcdn.com/images/1mi6b12000t9ykildEB99.jpg?proc=resize%2Fm_z%2Cw_375%2Ch_0%3Bformat%2Ff_webp%2C9C2E",
+    "w": 375,
+    "h": 667
+   }
+  ],
+  "Pu’er coffee farms": [
+   {
+    "id": "u-my2bwinf1y69",
+    "file": "pu-er-coffee-farms/u-my2bwinf1y69.jpg",
+    "thumb": "pu-er-coffee-farms/u-my2bwinf1y69_t.jpg",
+    "caption": "Drying coffee cherries",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1jV5UYjA0ap9OghP7IE4j7smyBKqV2gizGUGKVeWVuu9xQBhWtyPiTD_G&s=10",
+    "w": 563,
+    "h": 355
+   },
+   {
+    "id": "u-my2bwrslj8dc",
+    "file": "pu-er-coffee-farms/u-my2bwrslj8dc.jpg",
+    "thumb": "pu-er-coffee-farms/u-my2bwrslj8dc_t.jpg",
+    "caption": "Building among the trees at a coffee estate",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzCdD4mLbnQ_Cct0AhxcTNKVIhb5ZZIOQUMBjXzUdxkA&s",
+    "w": 276,
+    "h": 183
+   }
+  ],
+  "Jingmai": [
+   {
+    "id": "jingmai-04",
+    "file": "jingmai/04.jpg",
+    "thumb": "jingmai/04_t.jpg",
+    "caption": "Manghong village in evening light",
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%97%A5%E8%90%BD%E6%97%B6%E5%88%86%E7%9A%84%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8A%92%E6%B4%AA%E5%AF%A8_03.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "jingmai-07",
+    "file": "jingmai/07.jpg",
+    "thumb": "jingmai/07_t.jpg",
+    "caption": "Rooftops of Wengji village",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20251223_Wengji.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "jingmai-14",
+    "file": "jingmai/14.jpg",
+    "thumb": "jingmai/14_t.jpg",
+    "caption": "Temple on Jingmai Mountain",
+    "author": "xiquinhosilva",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%B1%B1_2026-04-06_02.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "jingmai-13",
+    "file": "jingmai/13.jpg",
+    "thumb": "jingmai/13_t.jpg",
+    "caption": "Wooden house on Jingmai Mountain",
+    "author": "xiquinhosilva",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%B1%B1_2026-04-06_08.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "jingmai-18",
+    "file": "jingmai/18.jpg",
+    "thumb": "jingmai/18_t.jpg",
+    "caption": "Ripe tea for tasting",
+    "author": "xiquinhosilva",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%B1%B1_2026-04-06_05.jpg",
+    "w": 1280,
+    "h": 861
+   },
+   {
+    "id": "jingmai-19",
+    "file": "jingmai/19.jpg",
+    "thumb": "jingmai/19_t.jpg",
+    "caption": "Drying and packing tea",
+    "author": "xiquinhosilva",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E8%BF%88%E5%B1%B1_2026-04-06_09.jpg",
+    "w": 1280,
+    "h": 853
+   }
+  ],
+  "Jingmai Dazhai": [
+   {
+    "id": "u-my260r2b1kh1",
+    "file": "jingmai-dazhai/u-my260r2b1kh1.jpg",
+    "thumb": "jingmai-dazhai/u-my260r2b1kh1_t.jpg",
+    "caption": "Old wooden village on Jingmai mountain",
+    "author": "tr-osdcp.qunarzz.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://tr-osdcp.qunarzz.com/tr_osd_tr_hy/tr-osd-tr-mapi-img_deea4cc80e2e44b6064e7f63138ce0f5.jpg_r_750x1000_.jpg",
+    "w": 750,
+    "h": 1000
+   },
+   {
+    "id": "u-my261jf3bmfw",
+    "file": "jingmai-dazhai/u-my261jf3bmfw.jpg",
+    "thumb": "jingmai-dazhai/u-my261jf3bmfw_t.jpg",
+    "caption": "Old village and forest on Jingmai mountain from the air",
+    "author": "ak-d.tripcdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://ak-d.tripcdn.com/images/0101612000f6sxy78D571_R_750_1624_R5_Q50.webp",
+    "w": 750,
+    "h": 1364
+   }
+  ],
+  "Upper Mangjing": [
+   {
+    "id": "u-my2bzie1qlo8",
+    "file": "upper-mangjing/u-my2bzie1qlo8.jpg",
+    "thumb": "upper-mangjing/u-my2bzie1qlo8_t.jpg",
+    "caption": "Wooden houses above a sea of clouds",
+    "author": "mekongtourism.org",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://mekongtourism.org/wp-content/uploads/2026/12/China-1024x575.jpg",
+    "w": 1024,
+    "h": 575
+   },
+   {
+    "id": "upper-mangjing-13",
+    "file": "upper-mangjing/13.jpg",
+    "thumb": "upper-mangjing/13_t.jpg",
+    "caption": "Meat drying in Manghong",
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%97%A5%E8%90%BD%E6%97%B6%E5%88%86%E7%9A%84%E6%99%AF%E8%BF%88%E5%B1%B1%E8%8A%92%E6%B4%AA%E5%AF%A8_02.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "upper-mangjing-01",
+    "file": "upper-mangjing/01.jpg",
+    "thumb": "upper-mangjing/01_t.jpg",
+    "caption": "Princess Banyan",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20251223_Gongzhu_Rong.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "upper-mangjing-09",
+    "file": "upper-mangjing/09.jpg",
+    "thumb": "upper-mangjing/09_t.jpg",
+    "caption": "Cooking fire in Manghong",
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%9C%E6%B2%A7_%E6%99%AF%E8%BF%88%E5%B1%B1%E4%B9%8B%E8%8A%92%E6%B4%AA%E5%AF%A8%E7%81%AB%E5%A0%86.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "upper-mangjing-08",
+    "file": "upper-mangjing/08.jpg",
+    "thumb": "upper-mangjing/08_t.jpg",
+    "caption": "Sunset over a village in Mangjing",
+    "author": "Tcchang0825",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E9%82%81%E5%8F%A4%E8%8C%B6%E5%9C%92%E8%8A%92%E6%99%AF%E6%9D%91%E5%B1%B1%E5%8D%80%E6%97%A5%E8%90%BD.jpg",
+    "w": 1280,
+    "h": 961
+   }
+  ],
+  "Jinghong": [
+   {
+    "id": "jinghong-15",
+    "file": "jinghong/15.jpg",
+    "thumb": "jinghong/15_t.jpg",
+    "caption": "Market in Jinghong, 2008",
+    "author": "Lukas Bergstrom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Market_in_Jinghong_2008-05-07.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "jinghong-18",
+    "file": "jinghong/18.jpg",
+    "thumb": "jinghong/18_t.jpg",
+    "caption": "Jinghong from the temple hill",
+    "author": "Chlukoe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinghongcity.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "jinghong-25",
+    "file": "jinghong/25.jpg",
+    "thumb": "jinghong/25_t.jpg",
+    "caption": "Mandou night market",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinghong_20250806_181445.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "jinghong-29",
+    "file": "jinghong/29.jpg",
+    "thumb": "jinghong/29_t.jpg",
+    "caption": "Water splashing at the Dai Garden",
+    "author": "Zhangzhugang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jinghong_Xishuangbanna_Daizu_Yuan_20250809_140925.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Lijiang": [
+   {
+    "id": "u-my20bufunr0n",
+    "file": "lijiang/u-my20bufunr0n.jpg",
+    "thumb": "lijiang/u-my20bufunr0n_t.jpg",
+    "caption": "Old town roofs and Jade Dragon Snow Mountain",
+    "author": "images.chinahighlights.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://images.chinahighlights.com/allpicture/2024/08/3cd3eaa0a1b24ff8ba0e3b92dfb9eb23_cut_600x550_79_1739289654.jpg",
+    "w": 600,
+    "h": 550
+   },
+   {
+    "id": "u-my20bixulhfu",
+    "file": "lijiang/u-my20bixulhfu.jpg",
+    "thumb": "lijiang/u-my20bixulhfu_t.jpg",
+    "caption": "Canal in the old town",
+    "author": "dynamic-media-cdn.tripadvisor.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/16/fe/c6/lijiang-old-town.jpg?w=900&h=500&s=1",
+    "w": 900,
+    "h": 500
+   },
+   {
+    "id": "u-my20bfojiroj",
+    "file": "lijiang/u-my20bfojiroj.jpg",
+    "thumb": "lijiang/u-my20bfojiroj_t.jpg",
+    "caption": "Black Dragon Pool and Jade Dragon Snow Mountain",
+    "author": "fabionodariphoto.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.fabionodariphoto.com/wp-content/uploads/2026/06/lijiang-black-dragon-pool-bridge-reflection.jpg",
+    "w": 1600,
+    "h": 1066
+   },
+   {
+    "id": "lijiang-03",
+    "file": "lijiang/03.jpg",
+    "thumb": "lijiang/03_t.jpg",
+    "caption": "Naxi men in fur clothing, stage show",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China-Naxi-people-with-drums-01.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "lijiang-07",
+    "file": "lijiang/07.jpg",
+    "thumb": "lijiang/07_t.jpg",
+    "caption": "Water wheel at the old town entrance",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-02.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "lijiang-11",
+    "file": "lijiang/11.jpg",
+    "thumb": "lijiang/11_t.jpg",
+    "caption": "Old street in Lijiang",
+    "author": "江上清风1961",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E5%8F%A4%E8%A1%97_-_panoramio_(4).jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "lijiang-24",
+    "file": "lijiang/24.jpg",
+    "thumb": "lijiang/24_t.jpg",
+    "caption": "Old town",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_lijiang_old_town_2012a.jpg",
+    "w": 1280,
+    "h": 854
+   },
+   {
+    "id": "u-my20bp8bfa1d",
+    "file": "lijiang/u-my20bp8bfa1d.jpg",
+    "thumb": "lijiang/u-my20bp8bfa1d_t.jpg",
+    "caption": "Bridge and tea house by the water",
+    "author": "i.redd.it",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://i.redd.it/n2po1ee4bl8e1.jpg",
+    "w": 1200,
+    "h": 1600
+   }
+  ],
+  "Blue Moon Valley": [
+   {
+    "id": "u-my2c1hre7s9s",
+    "file": "blue-moon-valley/u-my2c1hre7s9s.jpg",
+    "thumb": "blue-moon-valley/u-my2c1hre7s9s_t.jpg",
+    "caption": "Turquoise pools below snow peaks (the picture looks computer-made)",
+    "author": "gochinatravel.org",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.gochinatravel.org/_next/image?url=%2Fimages%2Fattractions%2Flijiang-blue-moon-valley.jpg&w=3840&q=72",
+    "w": 1264,
+    "h": 848
+   },
+   {
+    "id": "u-my2c1qlsfyq1",
+    "file": "blue-moon-valley/u-my2c1qlsfyq1.jpg",
+    "thumb": "blue-moon-valley/u-my2c1qlsfyq1_t.jpg",
+    "caption": "Boardwalk over the turquoise water",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs8Fzrc3GhUb-7rAT0I1TayDGpGhlXhaOSmAl5rWbr2gYHV0E-viVyRaw&s=10",
+    "w": 483,
+    "h": 635
+   },
+   {
+    "id": "u-my2c1dru5thv",
+    "file": "blue-moon-valley/u-my2c1dru5thv.jpg",
+    "thumb": "blue-moon-valley/u-my2c1dru5thv_t.jpg",
+    "caption": "Terraced falls at Blue Moon Valley",
+    "author": "news.cgtn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://news.cgtn.com/news/2026-09-27/Live-Discover-the-tranquil-beauty-of-Blue-Moon-Valley-1QMsBI5TRwk/img/223a44966d9c42679d0e6c65a05fa9a6/223a44966d9c42679d0e6c65a05fa9a6.png",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "id": "blue-moon-valley-07",
+    "file": "blue-moon-valley/07.jpg",
+    "thumb": "blue-moon-valley/07_t.jpg",
+    "caption": "Visitors at the turquoise pool",
+    "author": "Liuxingy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E7%8E%89%E9%BE%99%E8%93%9D%E6%9C%88%E8%B0%B7_02.jpg",
+    "w": 1280,
+    "h": 853
+   }
+  ],
+  "Tiger Leaping Gorge": [
+   {
+    "id": "u-my209ov6k5nb",
+    "file": "tiger-leaping-gorge/u-my209ov6k5nb.jpg",
+    "thumb": "tiger-leaping-gorge/u-my209ov6k5nb_t.jpg",
+    "caption": "Tiger Leaping Gorge",
+    "author": "d18sx48tl6nre5.cloudfront.net",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://d18sx48tl6nre5.cloudfront.net/webp_xl_40e2c873700173db7b055ba98e3a8c4d.webp",
+    "w": 1066,
+    "h": 1600
+   },
+   {
+    "id": "u-my209yothcfo",
+    "file": "tiger-leaping-gorge/u-my209yothcfo.jpg",
+    "thumb": "tiger-leaping-gorge/u-my209yothcfo_t.jpg",
+    "caption": "Viewing platform above the rapids in high water",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTobu4NhywhX4fuuU8_gybszPfikDl7vMKP7x9qhNYCWhFlX7fPp7zlHeo&s=10",
+    "w": 335,
+    "h": 597
+   },
+   {
+    "id": "u-my20airg4scf",
+    "file": "tiger-leaping-gorge/u-my20airg4scf.jpg",
+    "thumb": "tiger-leaping-gorge/u-my20airg4scf_t.jpg",
+    "caption": "Trail with a small stall high above the gorge",
+    "author": "e5rxtr4t5ah.exactdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://e5rxtr4t5ah.exactdn.com/wp-content/uploads/2025/08/tiger-leaping-narrow-path-vendors.jpg?strip=all",
+    "w": 825,
+    "h": 619
+   },
+   {
+    "id": "tiger-leaping-gorge-25",
+    "file": "tiger-leaping-gorge/25.jpg",
+    "thumb": "tiger-leaping-gorge/25_t.jpg",
+    "caption": "The rapids, long exposure",
+    "author": "Jason Zhang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiger_Leaping_Gorge_long-exposure.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "tiger-leaping-gorge-27",
+    "file": "tiger-leaping-gorge/27.jpg",
+    "thumb": "tiger-leaping-gorge/27_t.jpg",
+    "caption": "The river in December",
+    "author": "Tdxiang at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Tiger_Leaping_Gorge,_December_2006.JPG",
+    "w": 1280,
+    "h": 958
+   },
+   {
+    "id": "tiger-leaping-gorge-21",
+    "file": "tiger-leaping-gorge/21.jpg",
+    "thumb": "tiger-leaping-gorge/21_t.jpg",
+    "caption": "Corn drying in front of a wooden house, Lijiang area",
+    "author": "Alexander Savin",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E4%B8%BD%E6%B1%9F_04.jpg",
+    "w": 1280,
+    "h": 853
+   }
+  ],
+  "Shangri-La": [
+   {
+    "id": "u-my208kvmzygj",
+    "file": "shangri-la/u-my208kvmzygj.jpg",
+    "thumb": "shangri-la/u-my208kvmzygj_t.jpg",
+    "caption": "Songzanlin Monastery (the picture looks computer-made)",
+    "author": "cdn.chinasurvival.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://cdn.chinasurvival.com/images/city-guides/shangrila/songzanlin_monastery.webp",
+    "w": 481,
+    "h": 610
+   },
+   {
+    "id": "u-my205m3khc86",
+    "file": "shangri-la/u-my205m3khc86.jpg",
+    "thumb": "shangri-la/u-my205m3khc86_t.jpg",
+    "caption": "Horse rider by the lake at sunset",
+    "author": "k.sinaimg.cn",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://k.sinaimg.cn/n/sinakd20260618ac/407/w517h690/20260618/34e1-5fc16bc2c31ab182cfd8b0ae74ad49ee.jpg/w700d1q75cms.jpg",
+    "w": 517,
+    "h": 690
+   },
+   {
+    "id": "shangri-la-04",
+    "file": "shangri-la/04.jpg",
+    "thumb": "shangri-la/04_t.jpg",
+    "caption": "Stupa square, Dukezong old town",
+    "author": "Luca Casartelli",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shangri_La_(121112465).jpeg",
+    "w": 1280,
+    "h": 847
+   },
+   {
+    "id": "shangri-la-05",
+    "file": "shangri-la/05.jpg",
+    "thumb": "shangri-la/05_t.jpg",
+    "caption": "Incense burner and prayer flags",
+    "author": "Luca Casartelli",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC_8131_(21005857780).jpg",
+    "w": 1280,
+    "h": 847
+   },
+   {
+    "id": "shangri-la-09",
+    "file": "shangri-la/09.jpg",
+    "thumb": "shangri-la/09_t.jpg",
+    "caption": "Stupa in the meadows",
+    "author": "Luca Casartelli",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC_8268_(21201915661).jpg",
+    "w": 1280,
+    "h": 800
+   },
+   {
+    "id": "shangri-la-03",
+    "file": "shangri-la/03.jpg",
+    "thumb": "shangri-la/03_t.jpg",
+    "caption": "Small eatery in Shangri-La",
+    "author": "fish4fish",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20130530%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89%E5%8E%BF%E5%9F%8E%E5%8C%BA%E5%B0%8F%E5%90%83%E5%BA%97%E4%B8%80%E8%A7%92_-_panoramio.jpg",
+    "w": 1280,
+    "h": 658
+   },
+   {
+    "id": "shangri-la-02",
+    "file": "shangri-la/02.jpg",
+    "thumb": "shangri-la/02_t.jpg",
+    "caption": "Shangri-La town",
+    "author": "钟启明",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E9%A6%99%E6%A0%BC%E9%87%8C%E6%8B%89%E5%8E%BF%E5%9F%8E_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "u-my206fjtxijq",
+    "file": "shangri-la/u-my206fjtxijq.jpg",
+    "thumb": "shangri-la/u-my206fjtxijq_t.jpg",
+    "caption": "Riders at the Shangri-La horse festival",
+    "author": "p2.img.cctvpic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://p2.img.cctvpic.com/photoworkspace/contentimg/2026/06/22/2026062210492452382.png",
+    "w": 1269,
+    "h": 844
+   },
+   {
+    "id": "u-my206k9ggyfd",
+    "file": "shangri-la/u-my206k9ggyfd.jpg",
+    "thumb": "shangri-la/u-my206k9ggyfd_t.jpg",
+    "caption": "Horses and riders at the Shangri-La horse festival",
+    "author": "p5.img.cctvpic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://p5.img.cctvpic.com/photoworkspace/contentimg/2026/06/22/2026062210492487766.png",
+    "w": 1268,
+    "h": 844
+   },
+   {
+    "id": "u-my207wi2htlw",
+    "file": "shangri-la/u-my207wi2htlw.jpg",
+    "thumb": "shangri-la/u-my207wi2htlw_t.jpg",
+    "caption": "Horses waiting for riders on the grassland",
+    "author": "pbs.twimg.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://pbs.twimg.com/media/HXUMFKxaEAA--U9?format=jpg&name=large",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "id": "u-my2087421bpr",
+    "file": "shangri-la/u-my2087421bpr.jpg",
+    "thumb": "shangri-la/u-my2087421bpr_t.jpg",
+    "caption": "Black Dragon Pool and Jade Dragon Snow Mountain (this is in Lijiang)",
+    "author": "fodors.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.fodors.com/wp-content/uploads/2018/11/11_GoList_Asia_Yunnan-Provence_shutterstock_270995438.jpg",
+    "w": 1600,
+    "h": 1067
+   }
+  ],
+  "Dali": [
+   {
+    "id": "u-my20d52t0i9k",
+    "file": "dali/u-my20d52t0i9k.jpg",
+    "thumb": "dali/u-my20d52t0i9k_t.jpg",
+    "caption": "Erhai Lake at dusk",
+    "author": "res.klook.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://res.klook.com/images/fl_lossy.progressive,q_65/c_fill,w_1134,h_850/w_70,x_13,y_13,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/sxtyeys86rws8iqoijo8/LijiangErhaiLakeandDaliAncientCitySmallGroupTour.jpg",
+    "w": 1134,
+    "h": 850
+   },
+   {
+    "id": "dali-27",
+    "file": "dali/27.jpg",
+    "thumb": "dali/27_t.jpg",
+    "caption": "Dali from above",
+    "author": "Anthromesimages",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Urban_Dali_2019.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "dali-01",
+    "file": "dali/01.jpg",
+    "thumb": "dali/01_t.jpg",
+    "caption": "Temple opposite the west gate of the old town",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dali_Yunnan_China_Temple-01.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "dali-28",
+    "file": "dali/28.jpg",
+    "thumb": "dali/28_t.jpg",
+    "caption": "Xizhou old town",
+    "author": "Luca Casartelli",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xizhou_Town_(121112461).jpeg",
+    "w": 1280,
+    "h": 847
+   }
+  ],
+  "Jianshui": [
+   {
+    "id": "jianshui-22",
+    "file": "jianshui/22.jpg",
+    "thumb": "jianshui/22_t.jpg",
+    "caption": "Old street in Jianshui",
+    "author": "zhanyoun",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E6%B0%B4%E8%80%81%E8%A1%97_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "u-my20gd11vinc",
+    "file": "jianshui/u-my20gd11vinc.jpg",
+    "thumb": "jianshui/u-my20gd11vinc_t.jpg",
+    "caption": "Gate in the old town",
+    "author": "yunnanexploration.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.yunnanexploration.com/wp-content/uploads/2018/10/Jianshui-Old-Town-Honghe-19.jpg",
+    "w": 900,
+    "h": 600
+   },
+   {
+    "id": "u-my20g292unhu",
+    "file": "jianshui/u-my20g292unhu.jpg",
+    "thumb": "jianshui/u-my20g292unhu_t.jpg",
+    "caption": "Street in the old town",
+    "author": "yunnanexploration.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.yunnanexploration.com/wp-content/uploads/2018/10/Jianshui-Old-Town-Honghe-07.jpg",
+    "w": 900,
+    "h": 600
+   },
+   {
+    "id": "u-my20g5357o2b",
+    "file": "jianshui/u-my20g5357o2b.jpg",
+    "thumb": "jianshui/u-my20g5357o2b_t.jpg",
+    "caption": "Street in the old town",
+    "author": "yunnanexploration.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.yunnanexploration.com/wp-content/uploads/2018/10/Jianshui-Old-Town-Honghe-20.jpg",
+    "w": 900,
+    "h": 600
+   },
+   {
+    "id": "u-my20g8l188u5",
+    "file": "jianshui/u-my20g8l188u5.jpg",
+    "thumb": "jianshui/u-my20g8l188u5_t.jpg",
+    "caption": "Grilled Jianshui tofu",
+    "author": "yunnanexploration.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.yunnanexploration.com/wp-content/uploads/2019/08/jianshui-tofu.jpg",
+    "w": 600,
+    "h": 800
+   }
+  ],
+  "Yuanyang terraces": [
+   {
+    "id": "yuanyang-01",
+    "file": "yuanyang/01.jpg",
+    "thumb": "yuanyang/01_t.jpg",
+    "caption": "Honghe Hani rice terraces",
+    "author": "Jialiang Gao , www.peace-on-earth.org",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Terrace_field_yunnan_china_denoised.jpg",
+    "w": 1280,
+    "h": 829
+   },
+   {
+    "id": "yuanyang-12",
+    "file": "yuanyang/12.jpg",
+    "thumb": "yuanyang/12_t.jpg",
+    "caption": "Terraces at sunrise",
+    "author": "Chiu Ho-yang",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuanyang_Hani_Rice_Terraces_at_Sunrise.jpg",
+    "w": 1280,
+    "h": 719
+   },
+   {
+    "id": "yuanyang-03",
+    "file": "yuanyang/03.jpg",
+    "thumb": "yuanyang/03_t.jpg",
+    "caption": "Farming in the terraces",
+    "author": "JialiangGao www.peace-on-earth.org",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Subsistent_Farming_Southern_China.jpg",
+    "w": 1280,
+    "h": 841
+   },
+   {
+    "id": "yuanyang-24",
+    "file": "yuanyang/24.jpg",
+    "thumb": "yuanyang/24_t.jpg",
+    "caption": "Sunset at Bada, December",
+    "author": "Ping an Chang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%A3%A9%E9%81%94%E6%99%AF%E5%8D%80_20191224181845_03.jpg",
+    "w": 1280,
+    "h": 765
+   },
+   {
+    "id": "yuanyang-18",
+    "file": "yuanyang/18.jpg",
+    "thumb": "yuanyang/18_t.jpg",
+    "caption": "Sea of clouds at Bada",
+    "author": "chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_yuanyang_county_rice_terrace_bada_view_2012.jpg",
+    "w": 1280,
+    "h": 935
+   },
+   {
+    "id": "yuanyang-22",
+    "file": "yuanyang/22.jpg",
+    "thumb": "yuanyang/22_t.jpg",
+    "caption": "Bada terraces from the air",
+    "author": "Chensiyuan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:1_yuanyang_aerial_pano_2018.jpg",
+    "w": 1280,
+    "h": 647
+   }
+  ],
+  "Jade Dragon area": [
+   {
+    "id": "jade-dragon-25",
+    "file": "jade-dragon/25.jpg",
+    "thumb": "jade-dragon/25_t.jpg",
+    "caption": "Jade Dragon Snow Mountain",
+    "author": "Ma Martin",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1_Jade_Dragon_Snow_Mountain_-_panoramio.jpg",
+    "w": 1280,
+    "h": 800
+   },
+   {
+    "id": "jade-dragon-09",
+    "file": "jade-dragon/09.jpg",
+    "thumb": "jade-dragon/09_t.jpg",
+    "caption": "View from the top of the boardwalk, 4680 m",
+    "author": "Caihm",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8E%E6%A0%88%E9%81%93%E6%9C%80%E9%AB%98%E7%82%B9(4680m)%E4%BF%AF%E7%9E%B0%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "jade-dragon-23",
+    "file": "jade-dragon/23.jpg",
+    "thumb": "jade-dragon/23_t.jpg",
+    "caption": "Snowy forest on the mountain",
+    "author": "钉钉",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Forest_in_Jade_Dragon_Snow_Mountain.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Niru": [
+   {
+    "id": "u-my2bm9i1fjm1",
+    "file": "niru/u-my2bm9i1fjm1.jpg",
+    "thumb": "niru/u-my2bm9i1fjm1_t.jpg",
+    "caption": "Pack animals on the forest trail",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/tibetan-girl-horses.jpg",
+    "w": 1600,
+    "h": 1085
+   },
+   {
+    "id": "u-my2bmk0lser9",
+    "file": "niru/u-my2bmk0lser9.jpg",
+    "thumb": "niru/u-my2bmk0lser9_t.jpg",
+    "caption": "The guide and his horse, on the trek to Shudu Lake",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/tian-digging.jpg",
+    "w": 1600,
+    "h": 1138
+   },
+   {
+    "id": "u-my2bmpnob9pm",
+    "file": "niru/u-my2bmpnob9pm.jpg",
+    "thumb": "niru/u-my2bmpnob9pm_t.jpg",
+    "caption": "Hikers coming down to the pasture",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/hiking-down-to-pasture.jpg",
+    "w": 1600,
+    "h": 910
+   },
+   {
+    "id": "u-my2bn0xkq3sd",
+    "file": "niru/u-my2bn0xkq3sd.jpg",
+    "thumb": "niru/u-my2bn0xkq3sd_t.jpg",
+    "caption": "Horses and yaks on the pasture",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/tibetan-horses.jpg",
+    "w": 1600,
+    "h": 969
+   },
+   {
+    "id": "u-my2bof7xcq2l",
+    "file": "niru/u-my2bof7xcq2l.jpg",
+    "thumb": "niru/u-my2bof7xcq2l_t.jpg",
+    "caption": "Inside Mr. Tian’s guest house",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/tians-guest-house.jpg",
+    "w": 1600,
+    "h": 920
+   },
+   {
+    "id": "u-my2bokwwqwpt",
+    "file": "niru/u-my2bokwwqwpt.jpg",
+    "thumb": "niru/u-my2bokwwqwpt_t.jpg",
+    "caption": "Tractor and the road through Niru",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/niru-tractor.jpg",
+    "w": 1600,
+    "h": 1063
+   },
+   {
+    "id": "u-my2boqa36mgv",
+    "file": "niru/u-my2boqa36mgv.jpg",
+    "thumb": "niru/u-my2boqa36mgv_t.jpg",
+    "caption": "The village shop",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/niru-store.jpg",
+    "w": 1600,
+    "h": 1187
+   },
+   {
+    "id": "u-my2boxi6lr0l",
+    "file": "niru/u-my2boxi6lr0l.jpg",
+    "thumb": "niru/u-my2boxi6lr0l_t.jpg",
+    "caption": "The village school",
+    "author": "intothemiddlekingdom.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://intothemiddlekingdom.com/wp-content/uploads/2012/04/niru-school1.jpg",
+    "w": 1600,
+    "h": 1234
+   }
+  ],
+  "Nanbao pasture": [
+   {
+    "id": "u-my2bvmkopuzt",
+    "file": "nanbao-pasture/u-my2bvmkopuzt.jpg",
+    "thumb": "nanbao-pasture/u-my2bvmkopuzt_t.jpg",
+    "caption": "Yaks among flowering rhododendrons (the picture may be computer-made)",
+    "author": "ak-d.tripcdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://ak-d.tripcdn.com/images/1mi3o12000th5xpfz5F00.jpg?proc=resize%2Fm_z%2Cw_375%2Ch_0%3Bformat%2Ff_webp%2C9C2E",
+    "w": 375,
+    "h": 500
+   },
+   {
+    "id": "nanbao-pasture-08",
+    "file": "nanbao-pasture/08.jpg",
+    "thumb": "nanbao-pasture/08_t.jpg",
+    "caption": "Mountain lake on a trek from Niru",
+    "author": "Tiger",
+    "license": "CC BY-NC-ND 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "source": "https://www.flickr.com/photos/2tigers/316268840/",
+    "w": 500,
+    "h": 333
+   },
+   {
+    "id": "nanbao-pasture-04",
+    "file": "nanbao-pasture/04.jpg",
+    "thumb": "nanbao-pasture/04_t.jpg",
+    "caption": "Horses and hikers on the ridge",
+    "author": "Tiger",
+    "license": "CC BY-NC-ND 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "source": "https://www.flickr.com/photos/2tigers/316269534/",
+    "w": 500,
+    "h": 333
+   },
+   {
+    "id": "u-my2buve6y4n4",
+    "file": "nanbao-pasture/u-my2buve6y4n4.jpg",
+    "thumb": "nanbao-pasture/u-my2buve6y4n4_t.jpg",
+    "caption": "Tents among the rhododendrons",
+    "author": "yunnanexploration.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://yunnanexploration.com/wp-content/uploads/2018/06/Nanbao-Pasture-in-Niru-Village-Shangrila-05.jpg",
+    "w": 800,
+    "h": 533
+   }
+  ],
+  "Shudu Lake": [
+   {
+    "id": "shudu-lake-26",
+    "file": "shudu-lake/26.jpg",
+    "thumb": "shudu-lake/26_t.jpg",
+    "caption": "Shudu Lake with yaks on the shore, April",
+    "author": "Jinning Zhang",
+    "license": "CC BY-NC-ND 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "source": "https://www.flickr.com/photos/jinning/17178577527/",
+    "w": 1023,
+    "h": 428
+   },
+   {
+    "id": "shudu-lake-49",
+    "file": "shudu-lake/49.jpg",
+    "thumb": "shudu-lake/49_t.jpg",
+    "caption": "Tree on the green pasture, Pudacuo park, July",
+    "author": "Xiaofan Luo",
+    "license": "CC BY-NC-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "source": "https://www.flickr.com/photos/sailwings/35644036172/",
+    "w": 1023,
+    "h": 682
+   },
+   {
+    "id": "shudu-lake-37",
+    "file": "shudu-lake/37.jpg",
+    "thumb": "shudu-lake/37_t.jpg",
+    "caption": "Misty pasture in Pudacuo park, August",
+    "author": "Luca Casartelli",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/lccasartelli/21006402638/",
+    "w": 1024,
+    "h": 678
+   }
+  ],
+  "Deqin": [
+   {
+    "id": "deqin-06",
+    "file": "deqin/06.jpg",
+    "thumb": "deqin/06_t.jpg",
+    "caption": "White stupas and the Meili range",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0%E7%99%BD%E5%A1%94_-_2025-05-10_02.jpg",
+    "w": 1280,
+    "h": 961
+   },
+   {
+    "id": "deqin-13",
+    "file": "deqin/13.jpg",
+    "thumb": "deqin/13_t.jpg",
+    "caption": "Incense in front of Kawagarbo",
+    "author": "Cogburn CC",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kawagebo_%E5%8D%A1%E7%93%A6%E6%A0%BC%E5%8D%9A,_Meili_Snow_Mountains_%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1,_Yunnan,_2009_-_51993305224.jpg",
+    "w": 1280,
+    "h": 857
+   },
+   {
+    "id": "deqin-28",
+    "file": "deqin/28.jpg",
+    "thumb": "deqin/28_t.jpg",
+    "caption": "Lamp prayer hall at the viewpoint",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%A2%85%E9%87%8C%E9%9B%AA%E5%B1%B1%E9%A3%9E%E6%9D%A5%E5%AF%BA%E8%A7%82%E6%99%AF%E5%8F%B0_-_%E7%87%83%E7%81%AF%E7%A5%88%E6%84%BF%E6%AE%BF_-_2025-05-10.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Yubeng": [
+   {
+    "id": "yubeng-27",
+    "file": "yubeng/27.jpg",
+    "thumb": "yubeng/27_t.jpg",
+    "caption": "Snow peaks",
+    "author": "christiali",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deqen,_Yunnan,_China_-_panoramio_(24).jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "u-my212tedjnrm",
+    "file": "yubeng/u-my212tedjnrm.jpg",
+    "thumb": "yubeng/u-my212tedjnrm_t.jpg",
+    "caption": "White horse and temple in Yubeng",
+    "author": "boutiquechina.com.au",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://boutiquechina.com.au/images/destinations-v2/shangri-la/yubeng-view-winter-trek-forest-descent.jpeg",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "id": "u-my211meamfcv",
+    "file": "yubeng/u-my211meamfcv.jpg",
+    "thumb": "yubeng/u-my211meamfcv_t.jpg",
+    "caption": "Prayer flags under the snow peaks",
+    "author": "i.redd.it",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://i.redd.it/z3oo952jl90f1.jpg",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "id": "yubeng-26",
+    "file": "yubeng/26.jpg",
+    "thumb": "yubeng/26_t.jpg",
+    "caption": "Horse grazing",
+    "author": "christiali",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deqen,_Yunnan,_China_-_panoramio_(21).jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Bingzhongluo": [
+   {
+    "id": "bingzhongluo-04",
+    "file": "bingzhongluo/04.jpg",
+    "thumb": "bingzhongluo/04_t.jpg",
+    "caption": "Cross of Chongding Church",
+    "author": "蒋亦炯",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E4%B8%99%E4%B8%AD%E6%B4%9B%E9%87%8D%E4%B8%81%E6%95%99%E5%A0%821.JPG",
+    "w": 1280,
+    "h": 852
+   },
+   {
+    "id": "bingzhongluo-02",
+    "file": "bingzhongluo/02.jpg",
+    "thumb": "bingzhongluo/02_t.jpg",
+    "caption": "Chongding Church and a snow peak",
+    "author": "蒋亦炯",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E4%B8%99%E4%B8%AD%E6%B4%9B%E9%87%8D%E4%B8%81%E6%95%99%E5%A0%822.JPG",
+    "w": 1280,
+    "h": 852
+   },
+   {
+    "id": "bingzhongluo-07",
+    "file": "bingzhongluo/07.jpg",
+    "thumb": "bingzhongluo/07_t.jpg",
+    "caption": "Nu River near Gongshan",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%80%92%E6%B1%9F%E8%B4%A1%E5%B1%B1%E6%AE%B5_-_%E8%88%AA%E6%8B%8D_-_2024-06-01_01.jpg",
+    "w": 1280,
+    "h": 720
+   }
+  ],
+  "Liuku": [
+   {
+    "id": "u-my2c6xsyiyhy",
+    "file": "liuku/u-my2c6xsyiyhy.jpg",
+    "thumb": "liuku/u-my2c6xsyiyhy_t.jpg",
+    "caption": "River valley between steep mountains (the picture looks computer-made)",
+    "author": "ak-d.tripcdn.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://ak-d.tripcdn.com/images/1mi2412000k55lw9eD1A1.jpg?proc=source/trip",
+    "w": 1023,
+    "h": 940
+   },
+   {
+    "id": "u-my2c6l54hfpu",
+    "file": "liuku/u-my2c6l54hfpu.jpg",
+    "thumb": "liuku/u-my2c6l54hfpu_t.jpg",
+    "caption": "Liuku and the Nujiang river from the air",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3QuKI-WF06GSPs_aQwerAyZ7eJ8bUSyM-Pr_vZKCj8g&s=10",
+    "w": 597,
+    "h": 335
+   }
+  ],
+  "Baoshan": [
+   {
+    "id": "u-my1zkuzvreze",
+    "file": "baoshan/u-my1zkuzvreze.jpg",
+    "thumb": "baoshan/u-my1zkuzvreze_t.jpg",
+    "caption": "Baoshan from the air",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BF%9D%E5%B1%B1%E5%B8%82%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_%E5%85%A8%E6%99%AF_-_2024-06-02_02.jpg",
+    "w": 1120,
+    "h": 436
+   }
+  ],
+  "Tengchong": [
+   {
+    "id": "u-my2c3z0v55vr",
+    "file": "tengchong/u-my2c3z0v55vr.jpg",
+    "thumb": "tengchong/u-my2c3z0v55vr_t.jpg",
+    "caption": "Floating grass rafts on the Beihai wetland",
+    "author": "boutiquechina.com.au",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://boutiquechina.com.au/images/destinations-v2/tengchong/tengchong-people-beihai-wetland-floating-rafts-fishing.jpg",
+    "w": 1440,
+    "h": 1080
+   },
+   {
+    "id": "u-my2c34tfy1ny",
+    "file": "tengchong/u-my2c34tfy1ny.jpg",
+    "thumb": "tengchong/u-my2c34tfy1ny_t.jpg",
+    "caption": "Old washing pavilion by the river",
+    "author": "boutiquechina.com.au",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://boutiquechina.com.au/images/destinations-index/tengchong.jpg",
+    "w": 1068,
+    "h": 1600
+   },
+   {
+    "id": "u-my2c49fdcazv",
+    "file": "tengchong/u-my2c49fdcazv.jpg",
+    "thumb": "tengchong/u-my2c49fdcazv_t.jpg",
+    "caption": "Heshun old town",
+    "author": "chinatravelbyyou.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://www.chinatravelbyyou.com/wp-content/uploads/2026/04/Tengchong-Heshun-Ancient-Town.webp",
+    "w": 1024,
+    "h": 768
+   }
+  ],
+  "Anshi": [
+   {
+    "id": "u-my2hoqogs7iv",
+    "file": "anshi/u-my2hoqogs7iv.jpg",
+    "thumb": "anshi/u-my2hoqogs7iv_t.jpg",
+    "caption": "Tea terraces near Anshi",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFTN3vP-0r8AOrPwfRpJdVqm8WF6S5tpHL6pWTGsauF7SwaHckf-fB3ko&s=10",
+    "w": 640,
+    "h": 480
+   }
+  ],
+  "Fengqing": [
+   {
+    "id": "fengqing-02",
+    "file": "fengqing/02.jpg",
+    "thumb": "fengqing/02_t.jpg",
+    "caption": "Central farmers’ market",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E5%9F%8E%E4%B8%AD%E5%BF%83%E5%86%9C%E8%B4%B8%E5%B8%82%E5%9C%BA_-_2024-10-12.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "fengqing-14",
+    "file": "fengqing/14.jpg",
+    "thumb": "fengqing/14_t.jpg",
+    "caption": "Ancestral hall of Longhua Temple",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%87%A4%E5%9F%8E%E9%BE%99%E5%8D%8E%E5%AF%BA_-_%E7%A5%96%E5%A0%82_-_2024-10-12.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Yunxian": [
+   {
+    "id": "yunxian-46",
+    "file": "yunxian/46.jpg",
+    "thumb": "yunxian/46_t.jpg",
+    "caption": "Yunxian along the river, evening",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8E%BF%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2024-10-13_05.jpg",
+    "w": 1280,
+    "h": 720
+   }
+  ],
+  "Lincang": [
+   {
+    "id": "lincang-27",
+    "file": "lincang/27.jpg",
+    "thumb": "lincang/27_t.jpg",
+    "caption": "Lincang from the air",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%B4%E6%B2%A7%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2024-10-14_10.jpg",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "id": "lincang-15",
+    "file": "lincang/15.jpg",
+    "thumb": "lincang/15_t.jpg",
+    "caption": "Lincang railway station from the air",
+    "author": "瑞丽江的河水",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%B4%E6%B2%A7%E7%AB%99_-_%E8%88%AA%E6%8B%8D_-_2024-10-11_03.jpg",
+    "w": 1280,
+    "h": 720
+   }
+  ],
+  "Tropical Botanical Garden": [
+   {
+    "id": "menglun-06",
+    "file": "menglun/06.jpg",
+    "thumb": "menglun/06_t.jpg",
+    "caption": "Tropical rainforest in the botanical garden",
+    "author": "Yumeto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20251225_Tropical_rainforest_in_the_Xishuangbanna_Tropical_Botanical_Garden,_Chinese_Academy_of_Sciences.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "menglun-15",
+    "file": "menglun/15.jpg",
+    "thumb": "menglun/15_t.jpg",
+    "caption": "Giant water lilies (garden not confirmed)",
+    "author": "Colin W",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tropical_Botanical_Garden,_Xishuangbanna_-_panoramio_-_Colin_W.jpg",
+    "w": 1280,
+    "h": 720
+   }
+  ],
+  "Wild Elephant Valley": [
+   {
+    "id": "u-my25yac9ue9e",
+    "file": "wild-elephant-valley/u-my25yac9ue9e.jpg",
+    "thumb": "wild-elephant-valley/u-my25yac9ue9e_t.jpg",
+    "caption": "Elephant herd at the river below the tree houses",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyTOX-GbQuJFMdx4ErNQAnFsFz0h8Bs6Ov-mWfqaYJrVTt9BOPcsm0ESZ6&s=10",
+    "w": 772,
+    "h": 397
+   },
+   {
+    "id": "u-my25yhvugl6z",
+    "file": "wild-elephant-valley/u-my25yhvugl6z.jpg",
+    "thumb": "wild-elephant-valley/u-my25yhvugl6z_t.jpg",
+    "caption": "Elephant show",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLgwTFhfdYm7Uv08RR-N20VWHRFf5wjuzayFuDgQ1EdDQVr63E3ufOmg4&s=10",
+    "w": 681,
+    "h": 450
+   }
+  ],
+  "Manting Park": [
+   {
+    "id": "u-my2600svs7vv",
+    "file": "manting-park/u-my2600svs7vv.jpg",
+    "thumb": "manting-park/u-my2600svs7vv_t.jpg",
+    "caption": "Golden Dai-style pavilion among the trees",
+    "author": "Unknown",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "",
+    "w": 915,
+    "h": 1039
+   },
+   {
+    "id": "u-my25z502o3lg",
+    "file": "manting-park/u-my25z502o3lg.jpg",
+    "thumb": "manting-park/u-my25z502o3lg_t.jpg",
+    "caption": "Dai-style hall and forecourt",
+    "author": "encrypted-tbn0.gstatic.com",
+    "license": "copyright of its owner",
+    "licenseUrl": "",
+    "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWalxtYPbrJKpYgub2E0xrkDMaQ1bYDVo2HAUGaFodwJWgnq5eRK5YZFE&s=10",
+    "w": 537,
+    "h": 372
+   }
+  ]
+ }
+}

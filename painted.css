@@ -1,0 +1,90 @@
+/* The painted Map tab: two looks (scroll, ink), set by data-art on #stage */
+body{--paper:#f1e2bf;--ink:#2a1d13;--soft:#6b553a;--seal:#a82f22;--sealt:#fbeccb;--line:#c9b07a}
+body[data-art=ink]{--paper:#f6f2e7;--ink:#1c1c1c;--soft:#5c5a52;--seal:#a02a1e;--sealt:#fbf3e2;--line:#c4beac}
+#stage.art #map{background:var(--paper) url(art/paper-scroll.webp);font-family:inherit}#stage.art[data-art=ink] #map{background-image:url(art/paper-ink.webp)}
+.land-cv{transition:opacity .35s}
+.wash{pointer-events:none!important}
+.fig{position:absolute;left:0;top:0;transform-origin:0 0;cursor:pointer;pointer-events:none}
+.fig img{position:absolute;inset:0;width:100%;height:100%;display:block;transition:opacity .45s;opacity:0;user-select:none;-webkit-user-drag:none}.fig img.on{opacity:1}
+.fig{opacity:0;transition:opacity .5s}.fig.see{opacity:1}.fig .ht{position:absolute;inset:22% 8% 10%;border-radius:40%}.fig.see .ht{pointer-events:auto}
+.plate{position:absolute;display:flex;gap:6px;align-items:flex-start;white-space:nowrap;color:var(--ink);cursor:pointer;width:max-content}.plate.l{flex-direction:row-reverse;text-align:right}
+.plate .z{font:19px/19px 'Ma Shan Zheng','Noto Sans SC',serif;writing-mode:vertical-rl;background:var(--seal);color:var(--sealt);padding:4px 3px;border-radius:1px;box-shadow:inset 0 0 0 2px var(--seal),inset 0 0 0 2.7px color-mix(in srgb,var(--sealt) 75%,transparent)}
+.plate b{display:block;font:700 19px/1 'Cormorant Garamond',Georgia,serif}.plate i{display:block;font:italic 600 15px/1.15 'Cormorant Garamond',Georgia,serif}.plate em{display:block;font:600 12px/1.35 Archivo,system-ui,sans-serif;color:var(--seal)}
+.plate b,.plate i,.plate em{text-shadow:0 0 3px var(--paper),0 0 3px var(--paper),0 0 4px var(--paper),0 0 6px var(--paper)}
+.plate.s{gap:4px}.plate.s .z{font-size:14px;line-height:14px;padding:3px 2px}.plate.s b{font-size:15.5px}.plate.s i{font-size:13px}
+.leaflet-marker-icon.pw{background:none;border:0;width:0!important;height:0!important}.pw.hid{visibility:hidden}.pw.dimd{opacity:.35}
+#title{position:absolute;z-index:500;left:26px;top:26px;pointer-events:none;color:var(--ink);text-align:center;display:none}.art #title{display:block}#title .c{font:64px/62px 'Ma Shan Zheng',serif}#title .c span{display:block}#title i{font:italic 600 21px/1.2 'Cormorant Garamond',serif}#title .sl{margin:10px auto 0;width:34px;height:34px;background:var(--seal);color:var(--sealt);font:15px/15px 'Ma Shan Zheng',serif;display:grid;grid-template-columns:1fr 1fr;padding:2px;border-radius:3px;place-items:center}
+#comp{position:absolute;z-index:450;left:22px;bottom:22px;width:84px;pointer-events:none;color:var(--ink);opacity:.8;display:none}.art #comp{display:block}
+.art .box{border-radius:4px}.art #panel,.art #go,.art #cap,.art #play{background:color-mix(in srgb,var(--paper) 94%,#fff);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 3px 14px #3a28101f}
+.art #panel h1{font:700 23px/1.05 'Cormorant Garamond',Georgia,serif}.art #panel .sm{color:var(--soft)}.art #panel hr{border-color:var(--line)}.art #panel .seg{border-color:var(--ink)}.art #panel .seg label:has(:checked){background:var(--ink);color:var(--paper)}.art .tg input{accent-color:var(--seal)}
+
+#play{font:inherit;font-weight:700;border:0;cursor:pointer;width:100%;padding:9px;margin:0 0 8px;color:var(--sealt)!important;background:var(--seal)!important;border-radius:4px}#play:hover{filter:brightness(1.1)}#play:focus-visible{outline:3px solid #e2703a;outline-offset:2px}
+#cap{position:absolute;z-index:1100;left:50%;bottom:26px;transform:translateX(-50%);width:min(430px,calc(100vw - 24px));padding:14px 16px 12px;border-radius:4px;display:none}#cap.on{display:block}#cap .r{display:flex;gap:12px;align-items:flex-start}#cap .z{font:25px/25px 'Ma Shan Zheng',serif;writing-mode:vertical-rl;background:var(--seal);color:var(--sealt);padding:5px 4px;border-radius:1px}
+#cap h2{font:700 27px/1 'Cormorant Garamond',Georgia,serif;margin:0}#cap h2+i{font:italic 600 17px/1.2 'Cormorant Garamond',serif}#cap p{margin:5px 0 0;font-size:15px}#cap .bar{height:3px;background:var(--line);margin:12px 0 8px}#cap .bar i{display:block;height:100%;background:var(--seal);width:0}#cap .b{display:flex;gap:6px;justify-content:flex-end}#cap button{font:inherit;font-weight:600;min-height:38px;padding:0 13px;border:1px solid var(--line);border-radius:4px;background:none;color:inherit;cursor:pointer}#cap button:focus-visible{outline:3px solid #e2703a;outline-offset:1px}
+.tour #go,.tour #panel{display:none}
+.veh{pointer-events:none!important;background:none;border:0}.veh img{position:absolute;transform:translate(-50%,-88%);display:block;filter:drop-shadow(0 1px 1px #3a281055)}.veh.f img{transform:translate(-50%,-88%) scaleX(-1)}.veh.air img{transform:translate(-50%,-50%)}.veh.air.f img{transform:translate(-50%,-50%) scaleX(-1)}[data-art=ink] .veh img,[data-art=ink] .sky img{filter:grayscale(1)}
+.sky{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;display:none}.art .sky{display:block}.sky img{position:absolute}.sky .cl{opacity:.75;animation:dr 130s linear infinite}.sky .cr{left:-90px;animation:fl 75s linear infinite}
+@keyframes dr{from{transform:translateX(-22vw)}to{transform:translateX(118vw)}}@keyframes fl{0%{transform:translate(0,0)}55%{transform:translate(60vw,-13vh)}100%{transform:translate(calc(100vw + 200px),-30vh)}}
+@media(prefers-reduced-motion:reduce){.sky .cl{animation:none;transform:translateX(40vw)}.sky .cr{display:none}.fig,.fig img,.land-cv{transition:none}}
+@media(max-width:700px){#title{left:10px;top:auto;bottom:86px}#title .c{font-size:34px;line-height:34px}#title i{font-size:15px}#title .sl{display:none}#comp{display:none!important}.plate{gap:3px}.plate .z{font-size:13px;line-height:13px;padding:2px}.plate b{font-size:15px}.plate i{font-size:13px}.plate em{font-size:11px}.plate.s .z{font-size:11px;line-height:11px}.plate.s b{font-size:13.5px}.plate.s i{display:none}#cap{bottom:12px}}
+#card .zc{font:19px/1 'Ma Shan Zheng','Cormorant Garamond',serif;font-weight:400;color:#a82f22;white-space:nowrap;margin-left:4px}
+#tabs[hidden]{display:none}
+.fig small{position:absolute;left:50%;top:calc(100% + 5px);transform-origin:50% 0;transform:translateX(-50%) scale(var(--cs,1));white-space:nowrap;font:italic 600 19px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--soft);text-shadow:0 0 3px var(--paper),0 0 3px var(--paper),0 0 5px var(--paper);}
+#title,#comp{transition:opacity .4s}.near #title,.near #comp{opacity:0}
+.ld{position:absolute;left:0;top:0;height:0;border-top:1.2px solid var(--seal);transform-origin:0 0;opacity:.75;z-index:-1}
+#card .zc i{font:italic 600 18px/1 'Cormorant Garamond',Georgia,serif}body:has(#stage.art) #card{background:#fdf6e4;border-radius:4px;box-shadow:0 0 0 1px #c9b07a,0 4px 18px #3a281033}
+#stage #go{left:auto;right:172px;bottom:28px;transform:none;height:44px;display:flex;align-items:center;padding:0 18px;font-size:15px}
+/* pages: a menu button beside "My route" */
+#dock{position:fixed;z-index:1090;right:62px;bottom:28px;color-scheme:light}#menu{font:inherit;font-weight:700;font-size:15px;width:100px;height:44px;border:0;border-radius:24px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px}#menu svg{width:16px;height:14px;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#menu,#dock #tabs{background:color-mix(in srgb,var(--paper) 94%,#fff);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 3px 14px #3a28101f}body[data-art=tech] #menu,body[data-art=tech] #dock #tabs{background:#fff;box-shadow:0 4px 20px #0005}body:not([data-view=map]) #menu{box-shadow:0 0 0 1px var(--line),0 4px 18px #0003}
+#dock #tabs{position:absolute;top:auto;left:auto;right:0;bottom:54px;width:168px;display:grid;gap:2px;padding:5px;border-radius:10px;border:0}#dock:not(.on) #tabs{display:none}#dock #tabs button{text-align:left;min-height:42px;color:var(--ink)}#dock #tabs button:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}#dock #tabs [aria-current=page]{background:var(--ink)!important;color:var(--paper)}
+#menu:focus-visible,#dock :focus-visible{outline:3px solid #e2703a;outline-offset:1px}body:has(.tour) #dock{display:none}body[data-view=map] #dock{position:absolute;bottom:auto;top:calc(100svh - 72px)}.pg{padding-top:36px!important;padding-bottom:110px!important}#plan{padding-bottom:100px}
+@media(max-width:700px){#panel{top:8px!important}#stage #go{right:160px;bottom:34px;font-size:14px;padding:0 14px}#dock{right:56px;bottom:34px}body[data-view=map] #dock{top:calc(100svh - 78px)}#menu{font-size:14px;width:96px}}
+.fig .ht{cursor:pointer}
+.fly .leaflet-land-pane,.fly .leaflet-gold-pane,.fly .leaflet-edge-pane,.fly .leaflet-overlay-pane,.fly .leaflet-marker-pane{visibility:hidden}.fl{position:absolute;left:0;top:0;pointer-events:none}
+/* the background drawing sits back a little */
+#stage:not([data-art=tech]) .leaflet-land-pane,#stage:not([data-art=tech]) .fa,#stage:not([data-art=tech]) .leaflet-wash-pane{opacity:.75}
+#stage[data-art=scroll] .leaflet-land-pane,#stage[data-art=scroll] .fa,#stage[data-art=scroll] .leaflet-wash-pane{opacity:.48}.plate,.ld{transform-origin:0 0}
+@media(prefers-reduced-motion:reduce){.art .leaflet-pane{transition:none!important}}
+/* the panel: title and play button stay, the rest folds away */
+#stage{color-scheme:light}
+#panel{width:236px;padding:12px 14px}#panel h1{margin:0 0 9px;white-space:nowrap;font-size:17px}#play{margin:0}
+#opts summary{display:flex;justify-content:space-between;align-items:center;min-height:36px;margin:4px 0 -6px;font-size:14px;font-weight:600;list-style:none}#opts summary::-webkit-details-marker{display:none}#opts summary::after{content:"";width:8px;height:8px;margin:0 4px 4px 0;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .2s}#opts[open] summary{margin-bottom:0}#opts[open] summary::after{transform:translateY(4px) rotate(225deg)}#opts summary:focus-visible{outline:3px solid #e2703a;outline-offset:1px}
+#look{grid-template-columns:1fr 1fr;gap:1px;background:#14201f}#look label{background:#fff}.art #look{background:var(--ink)}.art #look label{background:color-mix(in srgb,var(--paper) 94%,#fff)}#look label:has(:checked){background:#14201f}.art #look label:has(:checked){background:var(--ink)}
+#panel .seg{margin:3px 0 9px}#panel .seg label{padding:6px 2px;font-size:13.5px}#panel hr{margin:6px 0}#key.mode{display:grid;grid-template-columns:1fr 1fr}#key.mode .k:last-child{grid-column:1/-1}#panel .k{padding:2px 0;min-height:26px;font-size:13.5px}#key .k i{width:20px;height:4px}#pk .k i.d{margin:0 4px}
+.tg{justify-content:space-between;flex-direction:row-reverse;font-size:14px;font-weight:600}.tg input{appearance:none;width:34px;height:20px;border-radius:10px;background:#8b8f88;position:relative;cursor:pointer;transition:background .2s;flex:none}.tg input::after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}.tg input:checked{background:var(--seal)}.tg input:checked::after{transform:translateX(14px)}.tg input:focus-visible{outline:3px solid #e2703a;outline-offset:2px}
+/* the technical look, also used for names on the real map */
+body[data-art=tech]{--paper:#f7f5ee;--ink:#14201f;--soft:#52605e;--seal:#0f6670;--sealt:#fff;--line:#cfd6d3}
+#stage.art[data-art=tech] #map{background:#0b3c43}[data-art=tech] .wash,[data-art=tech] .sky,[data-art=tech] #title,[data-art=tech] #comp{display:none!important}
+#stage[data-art=tech] .box,#stage[data-art=tech] #cap{border-radius:10px}#stage[data-art=tech] #play{border-radius:7px}
+[data-art=tech] #panel h1,[data-art=tech] #cap h2{font-family:Archivo,system-ui,sans-serif;font-weight:800}[data-art=tech] #panel h1{font-size:17px}[data-art=tech] #cap h2{font-size:21px}[data-art=tech] #cap h2+i,[data-art=tech] #cap .z{font-family:Archivo,'Noto Sans SC','Ma Shan Zheng',sans-serif;font-size:15px;line-height:17px}
+[data-art=tech] .plate{background:#f7f5eeeb;border-radius:4px;padding:2px 5px}[data-art=tech] .plate .z,[data-art=tech] .plate i{display:none}[data-art=tech] .plate b,[data-art=tech] .plate em{font-family:Archivo,system-ui,sans-serif;text-shadow:none}[data-art=tech] .plate b{font-size:14px;line-height:1.15}[data-art=tech] .plate.s b{font-size:12.5px;font-weight:600}[data-art=tech] .plate em{font-size:11.5px;line-height:1.25}
+[data-art=tech] .veh img{display:none}[data-art=tech] .veh::after{content:"";position:absolute;width:16px;height:16px;transform:translate(-50%,-50%);border-radius:50%;background:#14201f;border:3px solid #fff;box-shadow:0 1px 5px #0007;box-sizing:content-box}
+@media(max-width:700px){#panel{width:auto;padding:8px 12px 6px;display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px}#panel h1{margin:0}.art #panel h1{font-size:19px}#stage[data-art=tech] #panel h1{font-size:15px}#play{width:auto;padding:8px 12px;font-size:14px}#opts{grid-column:1/-1}#opts summary{min-height:32px;margin-bottom:0}[data-art=tech] .plate b{font-size:12px}[data-art=tech] .plate.s b{font-size:11px}[data-art=tech] .plate em{font-size:10.5px}}
+.art #panel h1{font-size:21.5px}#stage[data-art=tech] #panel h1{font-size:17px}@media(max-width:700px){.art #panel h1{font-size:19px}#stage[data-art=tech] #panel h1{font-size:15px}}
+#stage.tour #go{display:none}
+
+.fig small{transition:opacity .3s}.fig.sm small{opacity:0}
+/* Kawagarbo and the lands around Yunnan */
+.kw{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .5s}.kw.see{opacity:1}.kw img{width:100%;aspect-ratio:10/7;display:block;opacity:0;transition:opacity .5s}.kw.pic img{opacity:1}
+.kw small{position:absolute;left:50%;top:97%;transform-origin:50% 0;transform:translateX(-50%) scale(var(--ik));white-space:nowrap;font:italic 600 13px/1.1 'Cormorant Garamond',Georgia,serif;color:var(--soft);text-align:center;text-shadow:0 0 3px var(--paper),0 0 5px var(--paper)}.kw small b{display:block;font:700 15px/1 'Cormorant Garamond',Georgia,serif;color:var(--ink)}.kw.sm small span{display:none}.kw.sm small{left:9%;top:66%;transform-origin:100% 0;transform:translateX(-100%) scale(var(--ik))}@media(max-width:700px){.kw.sm small{display:none}}
+.land-nm{pointer-events:none!important}.land-nm span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font:600 12.5px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.26em;text-transform:uppercase;color:var(--ink);opacity:.27}
+[data-art=tech] .land-nm span{color:#fff;opacity:.24;font:600 9px/1 Archivo,system-ui,sans-serif}@media(max-width:700px){.land-nm span{font-size:8.5px}}
+.fig.big small{font-size:21.5px}@media(max-width:700px){.fig small{font-size:17px}.fig.big small{font-size:18px}}
+.kw:not(.sm) small{top:calc(100% + 2px);font-size:17px}.kw:not(.sm) small b{font-size:20px}
+.leaflet-edge-pane,.leaflet-gold-pane{transition:opacity .25s}
+/* place and route windows */
+#card h2{margin-right:30px}#card .cut{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;margin:6px 0 0}#card .lk{padding:4px 0;min-height:32px}
+#card .mini{grid-template-columns:repeat(4,1fr);gap:5px;margin-top:4px}#card .mini .ph{border-radius:4px;aspect-ratio:1}
+#card .pd [data-a=add]{background:#0f6670;border-color:#0f6670;color:#fff}#card .pd button{margin:0 4px 4px 0}
+.hard{color:#c8322b;font-weight:700;font-size:14px;margin:0 0 4px}
+#more{width:min(820px,calc(100vw - 24px));max-width:none;max-height:min(86dvh,900px);padding:0;border:0;border-radius:6px;background:#fdf9ee;color:#14201f;overflow:auto;overscroll-behavior:contain;box-shadow:0 0 0 1px #c9b07a,0 18px 60px #1b120b66}#more::backdrop{background:#1b1f1c99}
+#mb{padding:24px 28px 30px}#mb h2{font-size:28px;line-height:1.1;font-weight:800;margin:0 48px 6px 0}#mb h3{font-size:19px;line-height:1.2;margin:0 0 6px}#mb .zc{font:28px/1 'Ma Shan Zheng','Cormorant Garamond',serif;color:#a82f22;white-space:nowrap;margin-left:4px}#mb .zc i{font:italic 600 25px/1 'Cormorant Garamond',Georgia,serif}
+#mb .m{color:#52605e;font-size:14.5px;margin:4px 0 10px}#mb .m a{color:#0f6670}#mb .f{display:flex;gap:28px;font-size:19px;font-weight:800;flex-wrap:wrap;margin:8px 0 12px}#mb .f small{display:block;font-size:13.5px;font-weight:400;color:#52605e}#mb .ab+.ab{margin-top:10px}#mb ul{margin:0 0 14px;padding-left:20px;line-height:1.5}#mb ul,#mb .ab{font-size:16.5px}#mb .ab+h3{margin-top:18px}#mb section{border-top:1px solid #dccfa8;margin-top:24px;padding-top:18px}#mb .gal{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+#more>[data-close]{position:sticky;float:right;top:10px;margin:10px 10px 0 0;width:44px;height:44px;border:0;border-radius:50%;background:#fffdf6;box-shadow:0 1px 6px #3a281040;color:#14201f;font-size:24px;line-height:1;cursor:pointer;z-index:2}#more :focus-visible{outline:3px solid #e2703a;outline-offset:1px}
+@media(max-width:700px){#mb{padding:18px 16px 24px}#mb .gal{grid-template-columns:1fr 1fr}#mb h2{font-size:24px}#more{max-height:calc(100dvh - 24px)}}
+/* the crane beats its wings while it flies */
+.veh.air img{transform-origin:50% 25%;animation:flap .55s ease-in-out infinite alternate}@keyframes flap{from{scale:1 1.06}to{scale:1 .62}}@media(prefers-reduced-motion:reduce){.veh.air img{animation:none}}
+/* tour controls: three floating buttons, no window */
+#stage #cap{width:auto;padding:0;background:none;box-shadow:none;border:0;bottom:28px}#capb{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}#cap .b{gap:12px;justify-content:center}
+#stage #cap button{width:52px;height:52px;min-height:0;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--paper) 94%,#fff);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 3px 14px #3a281033}#stage #cap button:hover{background:#fff}#cap svg{width:24px;height:24px;fill:currentColor}#cap .pl,#cap .on .pa{display:none}#cap .on .pl{display:inline}
