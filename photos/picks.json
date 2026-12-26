@@ -1083,6 +1083,58 @@
     "h": 647
    }
   ],
+  "Shaxi": [
+   {
+    "id": "shaxi-30",
+    "file": "shaxi/30.jpg",
+    "thumb": "shaxi/30_t.jpg",
+    "caption": "Yujin bridge",
+    "author": "Hendrick Tomas",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaxi_(Shaxizhen)_-_Yunnan,_Yujin_Bridge_(40668554).jpg",
+    "w": 900,
+    "h": 600
+   },
+   {
+    "id": "shaxi-33",
+    "file": "shaxi/33.jpg",
+    "thumb": "shaxi/33_t.jpg",
+    "caption": "The river and fields below Shaxi",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Once_a_Mighty_River_(47809541172).jpg",
+    "w": 1280,
+    "h": 811
+   },
+   {
+    "id": "shaxi-10",
+    "file": "shaxi/10.jpg",
+    "thumb": "shaxi/10_t.jpg",
+    "caption": "Lane at night",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaxi_Old_Town_(43618035255).jpg",
+    "w": 1280,
+    "h": 1918
+   }
+  ],
+  "Shilong village": [
+   {
+    "id": "shilong-71",
+    "file": "shilong/71.jpg",
+    "thumb": "shilong/71_t.jpg",
+    "caption": "Baoxiang temple under the cliff, Shibaoshan",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/rod_waddington/30884667057/",
+    "w": 683,
+    "h": 1023
+   }
+  ],
   "Jade Dragon area": [
    {
     "id": "jade-dragon-25",
@@ -1305,6 +1357,20 @@
     "source": "https://www.flickr.com/photos/lccasartelli/21006402638/",
     "w": 1024,
     "h": 678
+   }
+  ],
+  "Yading trek": [
+   {
+    "id": "yading-32",
+    "file": "yading/32.jpg",
+    "thumb": "yading/32_t.jpg",
+    "caption": "Jampelyang and the Luorong pasture",
+    "author": "Dcpeets",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yading_Jampelyang-Yangmaiyong.jpg",
+    "w": 1280,
+    "h": 960
    }
   ],
   "Deqin": [
@@ -1667,6 +1733,432 @@
     "source": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWalxtYPbrJKpYgub2E0xrkDMaQ1bYDVo2HAUGaFodwJWgnq5eRK5YZFE&s=10",
     "w": 537,
     "h": 372
+   }
+  ],
+  "Jianchuan": [
+   {
+    "id": "jianchuan-06",
+    "file": "jianchuan/06.jpg",
+    "thumb": "jianchuan/06_t.jpg",
+    "caption": "Dong family house",
+    "author": "Kcx36",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%89%91%E5%B7%9D%E5%8E%BF%E8%91%A3%E6%B0%8F%E5%AE%B6%E5%AE%85_2024-08-07_01.jpg",
+    "w": 1280,
+    "h": 961
+   },
+   {
+    "id": "jianchuan-11",
+    "file": "jianchuan/11.jpg",
+    "thumb": "jianchuan/11_t.jpg",
+    "caption": "Fields near Jianchuan",
+    "author": "Osvin Chan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%89%91%E5%B7%9D%E5%86%9C%E7%94%B0.jpg",
+    "w": 1280,
+    "h": 750
+   }
+  ],
+  "Weibaoshan": [
+   {
+    "id": "weibaoshan-72",
+    "file": "weibaoshan/72.jpg",
+    "thumb": "weibaoshan/72_t.jpg",
+    "caption": "View from the heights of Weibaoshan",
+    "author": "Laurent Montoya",
+    "license": "CC BY-NC-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "source": "https://www.flickr.com/photos/ailairem/51314285770/",
+    "w": 1024,
+    "h": 683
+   },
+   {
+    "id": "weibaoshan-33",
+    "file": "weibaoshan/33.jpg",
+    "thumb": "weibaoshan/33_t.jpg",
+    "caption": "Wenchang palace and its garden pond",
+    "author": "Kcx36",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E5%B7%8D%E5%AE%9D%E5%B1%B1%E6%96%87%E6%98%8C%E5%AE%AB_02.jpg",
+    "w": 1280,
+    "h": 961
+   }
+  ],
+  "Nuodeng": [
+   {
+    "id": "nuodeng-12",
+    "file": "nuodeng/12.jpg",
+    "thumb": "nuodeng/12_t.jpg",
+    "caption": "The village through the trees",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuodeng_Village,_Yunnan_(50760756947).jpg",
+    "w": 1280,
+    "h": 854
+   },
+   {
+    "id": "nuodeng-07",
+    "file": "nuodeng/07.jpg",
+    "thumb": "nuodeng/07_t.jpg",
+    "caption": "Pack horses carrying firewood",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nuodeng_Pack_Horses_(47907460211).jpg",
+    "w": 1280,
+    "h": 896
+   },
+   {
+    "id": "nuodeng-27",
+    "file": "nuodeng/27.jpg",
+    "thumb": "nuodeng/27_t.jpg",
+    "caption": "Making joss sticks",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Making_Joss_Sticks_(49959653876).jpg",
+    "w": 1280,
+    "h": 854
+   },
+   {
+    "id": "nuodeng-35",
+    "file": "nuodeng/35.jpg",
+    "thumb": "nuodeng/35_t.jpg",
+    "caption": "Woman carrying firewood",
+    "author": "Anders Johnson",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nudeng_Village_-_panoramio_(10).jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "nuodeng-43",
+    "file": "nuodeng/43.jpg",
+    "thumb": "nuodeng/43_t.jpg",
+    "caption": "On the vine bridge",
+    "author": "Anders Johnson",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nudeng_Village_-_panoramio_(19).jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "nuodeng-36",
+    "file": "nuodeng/36.jpg",
+    "thumb": "nuodeng/36_t.jpg",
+    "caption": "The hills around Nuodeng",
+    "author": "Anders Johnson",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nudeng_Village_-_panoramio_(3).jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "nuodeng-22",
+    "file": "nuodeng/22.jpg",
+    "thumb": "nuodeng/22_t.jpg",
+    "caption": "Carved brackets, Confucius temple",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Confucian_Temple_(42722731960).jpg",
+    "w": 1280,
+    "h": 854
+   },
+   {
+    "id": "nuodeng-08",
+    "file": "nuodeng/08.jpg",
+    "thumb": "nuodeng/08_t.jpg",
+    "caption": "Tea in Nuodeng",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_in_Nuodeng_(30996997257).jpg",
+    "w": 1280,
+    "h": 854
+   }
+  ],
+  "Yuhuang temple, Nuodeng": [
+   {
+    "id": "yuhuang-20",
+    "file": "yuhuang/20.jpg",
+    "thumb": "yuhuang/20_t.jpg",
+    "caption": "Arch on the way to the Jade Emperor temple",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E8%AF%BA%E9%82%93%E7%8E%89%E7%9A%87%E9%98%81%E8%85%BE%E8%9B%9F%E8%B5%B7%E5%87%A4%E5%9D%8A_(50837154222).jpg",
+    "w": 1280,
+    "h": 963
+   },
+   {
+    "id": "yuhuang-72",
+    "file": "yuhuang/72.jpg",
+    "thumb": "yuhuang/72_t.jpg",
+    "caption": "Keeper of the temple",
+    "author": "Sleeve Collar",
+    "license": "CC BY-NC 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+    "source": "https://www.flickr.com/photos/skoller/2073886884/",
+    "w": 1023,
+    "h": 682
+   },
+   {
+    "id": "yuhuang-71",
+    "file": "yuhuang/71.jpg",
+    "thumb": "yuhuang/71_t.jpg",
+    "caption": "Painted ceiling with the constellations",
+    "author": "Sleeve Collar",
+    "license": "CC BY-NC 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+    "source": "https://www.flickr.com/photos/skoller/2073885678/",
+    "w": 1023,
+    "h": 682
+   }
+  ],
+  "Shuhe": [
+   {
+    "id": "shuhe-07",
+    "file": "shuhe/07.jpg",
+    "thumb": "shuhe/07_t.jpg",
+    "caption": "Horse riders in Shuhe",
+    "author": "Hanumann",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Riding_on_horse_in_Shuhe.jpg",
+    "w": 800,
+    "h": 558
+   },
+   {
+    "id": "shuhe-13",
+    "file": "shuhe/13.jpg",
+    "thumb": "shuhe/13_t.jpg",
+    "caption": "Wooden house with lanterns",
+    "author": "nobush",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%8E%AE%EF%BC%8D%E6%B0%91%E5%B1%85.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "shuhe-19",
+    "file": "shuhe/19.jpg",
+    "thumb": "shuhe/19_t.jpg",
+    "caption": "Stream in Shuhe",
+    "author": "wuzhongj",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%9F%E6%B2%B3%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "shuhe-02",
+    "file": "shuhe/02.jpg",
+    "thumb": "shuhe/02_t.jpg",
+    "caption": "Garden in Shuhe before a storm",
+    "author": "Luke Chantrell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shuhe_Street,_Lijiang,_Yunnan,_China.jpg",
+    "w": 1280,
+    "h": 960
+   },
+   {
+    "id": "shuhe-28",
+    "file": "shuhe/28.jpg",
+    "thumb": "shuhe/28_t.jpg",
+    "caption": "Jade Dragon Snow Mountain and fields near Shuhe",
+    "author": "wuzhongj",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E6%9D%9F%E6%B2%B3%E9%83%8A%E5%A4%96%EF%BC%8D%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1_-_panoramio.jpg",
+    "w": 1280,
+    "h": 960
+   }
+  ],
+  "Yuhu": [
+   {
+    "id": "yuhu-71",
+    "file": "yuhu/71.jpg",
+    "thumb": "yuhu/71_t.jpg",
+    "caption": "Yard and Jade Dragon Snow Mountain, Yuhu",
+    "author": "Rita Willaert",
+    "license": "CC BY-NC 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/2.0/",
+    "source": "https://www.flickr.com/photos/rietje/127154289/",
+    "w": 1024,
+    "h": 681
+   },
+   {
+    "id": "yuhu-83",
+    "file": "yuhu/83.jpg",
+    "thumb": "yuhu/83_t.jpg",
+    "caption": "Naxi woman on a village path",
+    "author": "dominiqueb",
+    "license": "CC BY-NC-ND 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "source": "https://www.flickr.com/photos/dominiqueb/1313154941/",
+    "w": 1024,
+    "h": 681
+   },
+   {
+    "id": "yuhu-78",
+    "file": "yuhu/78.jpg",
+    "thumb": "yuhu/78_t.jpg",
+    "caption": "Village street and mountains",
+    "author": "Matt Eshleman",
+    "license": "CC BY-NC-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "source": "https://www.flickr.com/photos/105714786@N06/12379208143/",
+    "w": 1023,
+    "h": 685
+   },
+   {
+    "id": "yuhu-80",
+    "file": "yuhu/80.jpg",
+    "thumb": "yuhu/80_t.jpg",
+    "caption": "Yuhu at dusk",
+    "author": "Matt Eshleman",
+    "license": "CC BY-NC-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "source": "https://www.flickr.com/photos/105714786@N06/12379300893/",
+    "w": 1023,
+    "h": 685
+   }
+  ],
+  "Liming": [
+   {
+    "id": "liming-74",
+    "file": "liming/74.jpg",
+    "thumb": "liming/74_t.jpg",
+    "caption": "Wooden houses below the cliffs, Laojun",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/rod_waddington/52392652334/",
+    "w": 1023,
+    "h": 683
+   },
+   {
+    "id": "liming-72",
+    "file": "liming/72.jpg",
+    "thumb": "liming/72_t.jpg",
+    "caption": "Red cliff at Laojun mountain",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/rod_waddington/52489907916/",
+    "w": 1024,
+    "h": 683
+   },
+   {
+    "id": "liming-80",
+    "file": "liming/80.jpg",
+    "thumb": "liming/80_t.jpg",
+    "caption": "Wooden house fronts, probably near Liming",
+    "author": "angieandsteve",
+    "license": "CC BY-NC-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "source": "https://www.flickr.com/photos/arittel/6509523957/",
+    "w": 1024,
+    "h": 683
+   }
+  ],
+  "Baoshan Stone City": [
+   {
+    "id": "baoshan-stone-14",
+    "file": "baoshan-stone/14.jpg",
+    "thumb": "baoshan-stone/14_t.jpg",
+    "caption": "The Stone City between green mountains",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baoshan_Stone_Village.jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "baoshan-stone-11",
+    "file": "baoshan-stone/11.jpg",
+    "thumb": "baoshan-stone/11_t.jpg",
+    "caption": "Daily card game",
+    "author": "Rod Waddington",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Daily_Game_in_Baoshan,_Yunnan,_China.jpg",
+    "w": 1280,
+    "h": 894
+   },
+   {
+    "id": "baoshan-stone-15",
+    "file": "baoshan-stone/15.jpg",
+    "thumb": "baoshan-stone/15_t.jpg",
+    "caption": "Pavilion with a view",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baoshan,_Yunnan_(50798273278).jpg",
+    "w": 1280,
+    "h": 854
+   },
+   {
+    "id": "baoshan-stone-08",
+    "file": "baoshan-stone/08.jpg",
+    "thumb": "baoshan-stone/08_t.jpg",
+    "caption": "Boy on the village steps",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boy_in_Baoshan_(45780149631).jpg",
+    "w": 1280,
+    "h": 1789
+   },
+   {
+    "id": "baoshan-stone-20",
+    "file": "baoshan-stone/20.jpg",
+    "thumb": "baoshan-stone/20_t.jpg",
+    "caption": "Lights of the village at dusk",
+    "author": "Rod Waddington from Kergunyah, Australia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yangtze_at_Baoshan_(50836572291).jpg",
+    "w": 1280,
+    "h": 854
+   }
+  ],
+  "Lugu Lake": [
+   {
+    "id": "lugu-15",
+    "file": "lugu/15.jpg",
+    "thumb": "lugu/15_t.jpg",
+    "caption": "Lige peninsula from the viewpoint",
+    "author": "N509FZ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lugu_Lake_from_Lige_Observation_Deck_(20230930180241).jpg",
+    "w": 1280,
+    "h": 853
+   },
+   {
+    "id": "lugu-40",
+    "file": "lugu/40.jpg",
+    "thumb": "lugu/40_t.jpg",
+    "caption": "Trees on the shore",
+    "author": "祝鱼贵",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20260226_Lugu_Lake_111.jpg",
+    "w": 1280,
+    "h": 960
    }
   ]
  }

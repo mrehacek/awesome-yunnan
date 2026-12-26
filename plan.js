@@ -15,7 +15,7 @@ for(const[i,to]of adj[q.n]||[]){const x=ED[i];if(q.l&&q.l.i==i)continue;const ch
 Q.push({c:q.c+x.h+ch+(x.mode=='flight'?2.5:0)+(x.pad||0),n:to,l:{i,f:q.n},h:q.h+x.h,steps:[...q.steps,{x,f:q.n,to,ch}]})}}return cache[k]=null};
 const tdays=p=>p.door<=4.5?0:Math.ceil(p.door/10);
 // ---- state
-const ex=()=>({ex:true,start:'2027-04-01',max:28,cap:4,stops:[['Kunming',3],['Dali',2],['Lijiang',2],['Shangri-La',3],['Yubeng',3],['Jinghong',4],['Jingmai',2],['Pu’er',1],['Kunming',2]]});
+const ex=()=>({ex:false,eg:true,start:'2027-04-01',max:28,cap:4,stops:[['Kunming',3],['Dali',2],['Lijiang',2],['Shangri-La',3],['Yubeng',3],['Jinghong',4],['Jingmai',2],['Pu’er',1],['Kunming',2]]});
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),trips=a=>(Array.isArray(a)?a:[]).slice(0,30).map(t=>String(t?.p??'').slice(0,120)).filter(Boolean).map(p=>({p}));
 const clean=s=>{const d=ex(),D=v=>/^\d{4}-\d\d-\d\d$/.test(v)&&!isNaN(ts(v)),N=(v,l,h)=>Math.min(h,Math.max(l,Math.round(+v)||l));if(!s||!Array.isArray(s.stops))return d;return{ex:!!s.ex,start:D(s.start)?s.start:d.start,max:N(s.max,1,90),cap:Math.min(15,Math.max(1,+s.cap||4)),stops:s.stops.filter(x=>x&&names.includes(x.p??x[0])).map(x=>[x.p??x[0],N(x.d??x[1],0,60),String(x.note??x[2]??'').slice(0,20000),trips(x.trips??x[3])]),kept:(Array.isArray(s.kept)?s.kept:[]).filter(x=>x&&names.includes(x.p)&&x.note).slice(-60).map(x=>({p:x.p,d:N(x.d,0,60),note:String(x.note).slice(0,20000),trips:trips(x.trips)}))}};
 let S=ex(),msg='',last=0;
@@ -36,7 +36,7 @@ Object.entries(V).filter(([,o])=>o.auto).sort((a,b)=>b[1].at-a[1].at).slice(3).f
 const ok=vput();drawVers();return ok};
 let hist=[],prev='',lastK=null,sel=null;
 // a run of typing in one note counts as one undo step
-const save=k=>{S.ex=false;const now=JSON.stringify(S);if(now!==prev){if(!k||k!==lastK)hist=[...hist.slice(-49),prev];lastK=k||null;prev=now}persist()};
+const save=k=>{S.eg=S.ex=false;const now=JSON.stringify(S);if(now!==prev){if(!k||k!==lastK)hist=[...hist.slice(-49),prev];lastK=k||null;prev=now}persist()};
 const setS=s=>{const i=S.stops.indexOf(sel);S=s;sel=S.stops[i]||null;prev=JSON.stringify(S)};
 const persist=()=>{last=Math.max(Date.now(),last+1);store();status('')};
 // ---- notes of removed stops wait in S.kept until the place is added again or the note is deleted
@@ -117,9 +117,9 @@ $('kept').innerHTML=S.kept?.length?`<h4>Notes from removed stops</h4>${S.kept.ma
 if(narrow()&&sel)$('stops').querySelector('.stop.on')?.after(ed);
 $('undo').disabled=!hist.length;if(!$('pl').hidden)picker();
 if(fk){const k=fk=='g'?`#stops [data-g="${fi}"]`:fk=='n'?'#ed textarea':fk=='t'?'#ed [data-t]':fd0.i!=null?`#plan [data-a="${fd0.a}"][data-i="${fd0.i}"]`:'';const e=k&&document.querySelector(k);if(e&&e!==document.activeElement)e.focus({preventScroll:true})}
-$('msg').textContent=msg;{const o=S.stops.map(s=>s[0]),j=o.indexOf('Jinghong'),k=o.indexOf('Lijiang');$('idea').hidden=j>=0&&k>=0&&j<k}if(!$('idea').hidden){const k=sched(IDEA.stops,IDEA.start);$('idea').innerHTML=`<span><b>Idea: ${IDEA.name}.</b> ${k.days} days from ${fd(ts(IDEA.start))}, longest journey ${hh(Math.max(...k.legs.map(q=>q?q.door:99)))}.</span> <button data-a="idea">Try it</button>`}$('exn').hidden=!S.ex;
+$('msg').textContent=msg;{const o=S.stops.map(s=>s[0]),j=o.indexOf('Jinghong'),k=o.indexOf('Lijiang');$('idea').hidden=j>=0&&k>=0&&j<k}if(!$('idea').hidden){const k=sched(IDEA.stops,IDEA.start);$('idea').innerHTML=`<span><b>Idea: ${IDEA.name}.</b> ${k.days} days from ${fd(ts(IDEA.start))}, longest journey ${hh(Math.max(...k.legs.map(q=>q?q.door:99)))}.</span> <button data-a="idea">Try it</button>`}$('exn').hidden=!S.eg;
 for(const[k,v]of[['start',S.start],['max',S.max],['cap',S.cap]])if(document.activeElement!==$(k))$(k).value=v;drawVers();
-document.getElementById('go').textContent=S.ex?'Plan my route ↓':'My route ↓';api.onchange&&api.onchange()};
+document.getElementById('go').textContent=S.eg?'Plan my route ↓':'My route ↓';api.onchange&&api.onchange()};
 const own=n=>S.stops.forEach(s=>{if(s[3])s[3]=s[3].filter(t=>t.p!=n)});
 const act=b=>{const i=+b.dataset.i,a=b.dataset.a,x=S.stops,n=b.dataset.n;msg='';
 if(a=='sel'){sel=sel===x[i]?null:x[i];return render()}
@@ -161,7 +161,7 @@ if(a=='xmore'){const o=$('xm').hidden;$('xm').hidden=!o;b.setAttribute('aria-exp
 if(a=='xclose'){$('xt').hidden=true;return $('xb').focus()}
 if(a=='copy'){const t=$('mdt'),all=!!b.dataset.all;t.value=md(all);if(all)$('xb').focus();xshut();$('xt').hidden=true;const say=m=>{$('xs').textContent=m;clearTimeout(xtm);xtm=setTimeout(()=>$('xs').textContent='',5000)},ok=()=>say(all?'Copied, with unused places and connections.':'Current plan copied.'),no=()=>{$('xt').hidden=false;t.focus();t.select();say('Press Ctrl+C to copy.')};try{navigator.clipboard.writeText(t.value).then(ok,no)}catch(x){no()}return}
 if(a=='vsave'){e.preventDefault();return vsave()}
-if(a=='vload'){const o=V[b.dataset.id];if(!o)return;keep(`Before loading “${o.name}”`.slice(0,60),true);const before=prev,nm=o.name,old=S.kept||[];setS(clean(o.plan));for(const k of old)if(!S.kept.some(q=>q.p==k.p&&q.note==k.note)&&!S.stops.some(q=>q[0]==k.p&&q[2]==k.note))S.kept.push(k);S.ex=false;prev=JSON.stringify(S);hist=[...hist.slice(-49),before];lastK=null;sel=narrow()?null:S.stops[0]||null;gone=null;vmsg=`Loaded “${nm}”.`;persist();render();$('totals').scrollIntoView({block:'center'});return}
+if(a=='vload'){const o=V[b.dataset.id];if(!o)return;keep(`Before loading “${o.name}”`.slice(0,60),true);const before=prev,nm=o.name,old=S.kept||[];setS(clean(o.plan));for(const k of old)if(!S.kept.some(q=>q.p==k.p&&q.note==k.note)&&!S.stops.some(q=>q[0]==k.p&&q[2]==k.note))S.kept.push(k);S.eg=S.ex=false;prev=JSON.stringify(S);hist=[...hist.slice(-49),before];lastK=null;sel=narrow()?null:S.stops[0]||null;gone=null;vmsg=`Loaded “${nm}”.`;persist();render();$('totals').scrollIntoView({block:'center'});return}
 if(a=='vdel'){const id=b.dataset.id,o=vdrop(id);if(!o)return;gone=[id,o];vmsg=`Deleted “${o.name}”.`;drawVers();$('vun').focus();return}
 if(a=='vundo'){if(!gone)return;const[id,o]=gone;gone=null;V[id]=o;vput();vmsg=`“${o.name}” is back.`;drawVers();return}
 act(b)});

@@ -33,13 +33,14 @@ body[data-art=ink]{--paper:#f6f2e7;--ink:#1c1c1c;--soft:#5c5a52;--seal:#a02a1e;-
 #title,#comp{transition:opacity .4s}.near #title,.near #comp{opacity:0}
 .ld{position:absolute;left:0;top:0;height:0;border-top:1.2px solid var(--seal);transform-origin:0 0;opacity:.75;z-index:-1}
 #card .zc i{font:italic 600 18px/1 'Cormorant Garamond',Georgia,serif}body:has(#stage.art) #card{background:#fdf6e4;border-radius:4px;box-shadow:0 0 0 1px #c9b07a,0 4px 18px #3a281033}
-#stage #go{left:auto;right:172px;bottom:28px;transform:none;height:44px;display:flex;align-items:center;padding:0 18px;font-size:15px}
-/* pages: a menu button beside "My route" */
-#dock{position:fixed;z-index:1090;right:62px;bottom:28px;color-scheme:light}#menu{font:inherit;font-weight:700;font-size:15px;width:100px;height:44px;border:0;border-radius:24px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:9px}#menu svg{width:16px;height:14px;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-#menu,#dock #tabs{background:color-mix(in srgb,var(--paper) 94%,#fff);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 3px 14px #3a28101f}body[data-art=tech] #menu,body[data-art=tech] #dock #tabs{background:#fff;box-shadow:0 4px 20px #0005}body:not([data-view=map]) #menu{box-shadow:0 0 0 1px var(--line),0 4px 18px #0003}
-#dock #tabs{position:absolute;top:auto;left:auto;right:0;bottom:54px;width:168px;display:grid;gap:2px;padding:5px;border-radius:10px;border:0}#dock:not(.on) #tabs{display:none}#dock #tabs button{text-align:left;min-height:42px;color:var(--ink)}#dock #tabs button:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}#dock #tabs [aria-current=page]{background:var(--ink)!important;color:var(--paper)}
-#menu:focus-visible,#dock :focus-visible{outline:3px solid #e2703a;outline-offset:1px}body:has(.tour) #dock{display:none}body[data-view=map] #dock{position:absolute;bottom:auto;top:calc(100svh - 72px)}.pg{padding-top:36px!important;padding-bottom:110px!important}#plan{padding-bottom:100px}
-@media(max-width:700px){#panel{top:8px!important}#stage #go{right:160px;bottom:34px;font-size:14px;padding:0 14px}#dock{right:56px;bottom:34px}body[data-view=map] #dock{top:calc(100svh - 78px)}#menu{font-size:14px;width:96px}}
+#stage #go{left:auto;right:62px;bottom:28px;transform:none;height:44px;display:flex;align-items:center;padding:0 18px;font-size:15px}
+/* pages: a bar with all tabs, floating at the bottom centre of every page */
+#dock{position:fixed;z-index:1090;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);color-scheme:light}
+#dock #tabs{position:static;display:flex;gap:2px;padding:3px;border:0;border-radius:22px;background:color-mix(in srgb,var(--paper) 94%,#fff);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 4px 20px #3a28103d}body[data-art=tech] #dock #tabs{background:#fff;box-shadow:0 4px 20px #0005}
+#dock #tabs button{flex:none;min-height:38px;padding:0 14px;border-radius:19px;font-size:14px;white-space:nowrap;color:var(--ink)}#dock #tabs button:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}#dock #tabs [aria-current=page]{background:var(--ink)!important;color:var(--paper)}
+#dock :focus-visible{outline:3px solid #e2703a;outline-offset:1px}body:has(.tour) #dock{display:none}.pg{padding-top:36px!important;padding-bottom:120px!important}#plan{padding-bottom:120px}
+@media(max-width:920px){#stage #go{bottom:84px}#stage:not(.tour) .leaflet-bottom.leaflet-right .leaflet-control-zoom{margin-bottom:84px}}
+@media(max-width:700px){#panel{top:8px!important}#stage #go{right:56px;font-size:14px;padding:0 14px}#dock #tabs button{padding:0 clamp(6px,calc(7vw - 14px),14px)}#card{bottom:calc(82px + env(safe-area-inset-bottom,0px))!important}#title{bottom:84px}}
 .fig .ht{cursor:pointer}
 .fly .leaflet-land-pane,.fly .leaflet-gold-pane,.fly .leaflet-edge-pane,.fly .leaflet-overlay-pane,.fly .leaflet-marker-pane{visibility:hidden}.fl{position:absolute;left:0;top:0;pointer-events:none}
 /* the background drawing sits back a little */

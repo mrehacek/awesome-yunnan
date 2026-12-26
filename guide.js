@@ -11,7 +11,13 @@ if(v=='map')window.__t?.map.invalidateSize();if(v=='places')drawPlaces();if(v=='
 const okf=f=>/^[\w\-./]+$/.test(f||'')&&!f.includes('..');
 const loadPicks=async()=>{try{const r=await fetch('photos/picks.json');if(!r.ok)return;const j=await r.json();for(const n of [...names,...SIGHTS.map(s=>s.name)])if(Array.isArray(j.places?.[n]))picks[n]=j.places[n].filter(x=>x&&okf(x.file));if(view=='places'&&!editing)drawPlaces()}catch(e){}};
 const credit=x=>{const s=https(x.source),l=https(x.licenseUrl);return`${esc(x.author||'Unknown')}, ${l?`<a href="${l}" target="_blank" rel="noopener">${esc(x.license)}</a>`:esc(x.license)}${s?`, <a href="${s}" target="_blank" rel="noopener">source</a>`:''}`};
-const thumb=(n,x,i)=>`<button class="ph" data-n="${esc(n)}" data-ph="${i}" aria-label="Open photo: ${esc(x.caption||n)}"><img loading="lazy" decoding="async" alt="${esc(x.caption||n)}" src="photos/${esc(okf(x.thumb)?x.thumb:x.file)}"></button>`;
+const thumb=(n,x,i)=>`<button class="ph" data-n="${esc(n)}" data-ph="${i}" aria-label="Open photo: ${esc(x.caption||n)}"><img loading="lazy" decoding="async" alt="${esc(x.caption||n)}" data-t="${esc(okf(x.thumb)?x.thumb:'')}" data-f="${esc(x.file)}"></button>`;
+// small photos: one file per place (photos/<place>/t.json, file name -> data URL), because a page can hold only 512 files.
+// Without that file (the offline copy) the small photo's own file is used, then the full one.
+// Each picture is filled in when it comes near the screen
+const packs={},pack=d=>packs[d]??=Promise.resolve({});
+const near=new IntersectionObserver(l=>{for(const e of l)if(e.isIntersecting){const i=e.target,[d,f]=i.dataset.t.split('/');near.unobserve(i);pack(d).then(t=>{const big='photos/'+i.dataset.f;i.onerror=()=>{i.onerror=null;i.src=big};i.src=t[f]||(f?'photos/'+i.dataset.t:big)})}},{rootMargin:'400px'});
+new MutationObserver(l=>{for(const m of l)for(const n of m.addedNodes)if(n.nodeType==1)for(const i of n.matches('img[data-t]')?[n]:n.querySelectorAll('img[data-t]'))near.observe(i)}).observe(document.documentElement,{childList:true,subtree:true});
 // videos of a place, from VIDEOS in places.js: links that open YouTube, because the page may not load its player
 const video=v=>`<a class="ph vd" href="${https(v.url)}" target="_blank" rel="noopener" aria-label="Watch on YouTube: ${esc(v.title)}, ${esc(v.time)}"><svg viewBox="0 0 160 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#2f6f6b" d="M0 120V84L34 50l22 26 32-46 30 44 18-18 24 28v36z"/><path fill="#f4ead2" d="M88 30 74 50l8-3 6 6 7-5 7 3z"/><path fill="#1c4a49" d="M0 120v-18l40-14 44 16 40-14 36 12v18z"/></svg><i></i><span>${esc(v.time)}</span></a>`,vids=n=>VIDEOS[n]||[];
 let lb=null;
